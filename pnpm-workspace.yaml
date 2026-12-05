@@ -69,10 +69,10 @@ catalogs:
     '@fontsource/rubik': 5.3.0
     '@heroicons/react': 2.2.0
     clsx: 2.1.1
-    daisyui: 5.8.2
+    daisyui: 5.8.3
     framer-motion: 14.14.0
     react-dropzone: 20.2.1
-    react-intl: 12.2.0
+    react-intl: 12.2.2
   state:
     immer: 11.2.13
     jotai: 3.0.2
