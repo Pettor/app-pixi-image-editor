@@ -74,7 +74,7 @@ catalogs:
     react-dropzone: 20.2.1
     react-intl: 12.2.0
   state:
-    immer: 11.2.10
+    immer: 11.2.13
     jotai: 3.0.2
     jotai-effect: 2.4.2
   validation:

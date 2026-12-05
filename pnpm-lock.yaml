@@ -343,8 +343,8 @@ catalogs:
       version: 19.1.0-rc.3
   state:
     immer:
-      specifier: 11.2.10
-      version: 11.2.10
+      specifier: 11.2.13
+      version: 11.2.13
     jotai:
       specifier: 3.0.2
       version: 3.0.2
@@ -605,7 +605,7 @@ importers:
         version: 5.8.2
       immer:
         specifier: catalog:state
-        version: 11.2.10
+        version: 11.2.13
       jotai:
         specifier: catalog:state
         version: 3.0.2(@types/react@19.3.3)(react@19.3.1)
@@ -4666,8 +4666,8 @@ packages:
     resolution: {integrity: sha512-YYNsSlXBjMk92SKnkwvB5LOVSa6OznlFUGcsvrFgNJbJCd0M1XKeFVRc8ZByeCqz32FivYNHJVooLmdqrmvp/Q==}
     engines: {node: '>= 4'}
 
-  immer@11.2.10:
-    resolution: {integrity: sha512-pzANBj+0A9u+prdhBJ14DVi44vCvVUQzBa8DKt6I0AMCokPHtt722BK9IX5bFC70xUSU9TnzLRIJLTGqIzjEFw==}
+  immer@11.2.13:
+    resolution: {integrity: sha512-APCAndbWjj/fqxe7EXYq1TesdC30XCMPifhd0lyGVELvwLu6d5URaTzdvm6TX78NmuuuMa0/Nxv/D7BcXx5NnQ==}
 
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
@@ -10426,7 +10426,7 @@ snapshots:
 
   ignore@7.0.8: {}
 
-  immer@11.2.10: {}
+  immer@11.2.13: {}
 
   import-fresh@3.3.1:
     dependencies:
