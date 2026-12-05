@@ -38,13 +38,13 @@
     "test:e2e:env:coverage": "turbo run test:e2e:env:coverage"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@commitlint/types": "21.2.3",
-    "@types/node": "26.6.6",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/types": "21.3.0",
+    "@types/node": "26.6.11",
     "fast-xml-parser": "5.12.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "move-cli": "catalog:dev",
     "nyc": "catalog:dev",
     "prettier": "3.10.1",
