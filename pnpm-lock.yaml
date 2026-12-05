@@ -320,8 +320,8 @@ catalogs:
       version: 7.4.1
   pixi:
     '@pixi/react':
-      specifier: 8.0.5
-      version: 8.0.5
+      specifier: 9.0.0
+      version: 9.0.0
     pixi-filters:
       specifier: 6.1.5
       version: 6.1.5
@@ -593,7 +593,7 @@ importers:
         version: link:../../packages/ui
       '@pixi/react':
         specifier: catalog:pixi
-        version: 8.0.5(@types/react@19.3.3)(pixi.js@8.23.0)(react@19.3.1)
+        version: 9.0.0(@types/react@19.3.3)(pixi.js@8.23.0)(react@19.3.1)
       '@tanstack/react-router':
         specifier: catalog:tanstack
         version: 1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2557,11 +2557,15 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@pixi/react@8.0.5':
-    resolution: {integrity: sha512-Z1VRdnv9Gh+lTLzNKjpS7GaTNDjUxRVJNtIdtK2i0sCpigvjx5mvJ72EPLhBFgepB6j3ZCkL0YBb6BqgTGbhGA==}
+  '@pixi/react@9.0.0':
+    resolution: {integrity: sha512-fNNhz3tWN3L728mJnyfX5i/kuc5jgNonfiLpmNVZI9oTye9zMEqxfPEB3ZD8+5vwlCXUpaVfwxj2qurbeB2AOg==}
     peerDependencies:
+      '@pixi/3d': ^0.1.0
       pixi.js: ^8.2.6
       react: 19.3.1
+    peerDependenciesMeta:
+      '@pixi/3d':
+        optional: true
 
   '@pkgr/core@0.3.6':
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
@@ -8291,7 +8295,7 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.21.2':
     optional: true
 
-  '@pixi/react@8.0.5(@types/react@19.3.3)(pixi.js@8.23.0)(react@19.3.1)':
+  '@pixi/react@9.0.0(@types/react@19.3.3)(pixi.js@8.23.0)(react@19.3.1)':
     dependencies:
       its-fine: 2.0.0(@types/react@19.3.3)(react@19.3.1)
       pixi.js: 8.23.0
