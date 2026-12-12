@@ -70,9 +70,9 @@ catalogs:
     '@heroicons/react': 2.2.0
     clsx: 2.1.1
     daisyui: 5.8.3
-    framer-motion: 14.14.0
+    framer-motion: 15.0.1
     react-dropzone: 20.2.1
-    react-intl: 12.2.2
+    react-intl: 12.2.3
   state:
     immer: 11.2.14
     jotai: 3.1.0
