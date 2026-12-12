@@ -47,7 +47,7 @@
     "lint-staged": "17.6.3",
     "move-cli": "catalog:dev",
     "nyc": "catalog:dev",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-tailwindcss": "0.8.1",
     "rimraf": "catalog:dev",
     "sherif": "1.13.0",
