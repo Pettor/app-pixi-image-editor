@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{f as t,p as n}from"./useSetAtom-CCAq-D4j.js";var r,i;function a(){return(a=e((()=>{n(),r=t(!1),i=t(null,(e,t)=>t(r,e=>!e))})))()}export{a as n,i as r,r as t};
