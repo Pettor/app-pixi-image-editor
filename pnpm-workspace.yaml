@@ -74,9 +74,9 @@ catalogs:
     react-dropzone: 20.2.1
     react-intl: 12.2.2
   state:
-    immer: 11.2.13
-    jotai: 3.0.2
-    jotai-effect: 2.4.2
+    immer: 11.2.14
+    jotai: 3.1.0
+    jotai-effect: 2.4.3
   validation:
     '@hookform/resolvers': 7.0.12
     zod: 4.6.7
