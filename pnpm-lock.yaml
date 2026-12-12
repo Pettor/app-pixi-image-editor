@@ -326,8 +326,8 @@ catalogs:
       specifier: 6.1.5
       version: 6.1.5
     pixi-viewport:
-      specifier: 7.0.3
-      version: 7.0.3
+      specifier: 7.1.0
+      version: 7.1.0
     pixi.js:
       specifier: 8.23.0
       version: 8.23.0
@@ -617,7 +617,7 @@ importers:
         version: 6.1.5(pixi.js@8.23.0)
       pixi-viewport:
         specifier: catalog:pixi
-        version: 7.0.3(pixi.js@8.23.0)
+        version: 7.1.0(pixi.js@8.23.0)
       pixi.js:
         specifier: catalog:pixi
         version: 8.23.0
@@ -5441,8 +5441,8 @@ packages:
     peerDependencies:
       pixi.js: '>=8.0.0-0'
 
-  pixi-viewport@7.0.3:
-    resolution: {integrity: sha512-2KjSByTnsGhoZGG43WrZuyLXK3ZTnpWxLZkjyUSS6Z5nDRi2AvW88oU7yl4RiMYP0yRZTfC33p5jFJf4c8uNpg==}
+  pixi-viewport@7.1.0:
+    resolution: {integrity: sha512-6CYUDEGImcmbE+kr8+QEBZQdz21nhkWXcKWzWMStWnhx4dqw7aNQEQVcYQ/0LgQamNOjFw7+vXehhwu4mT2ohQ==}
     peerDependencies:
       pixi.js: '>=8'
 
@@ -11228,7 +11228,7 @@ snapshots:
       '@types/gradient-parser': 0.1.5
       pixi.js: 8.23.0
 
-  pixi-viewport@7.0.3(pixi.js@8.23.0):
+  pixi-viewport@7.1.0(pixi.js@8.23.0):
     dependencies:
       pixi.js: 8.23.0
 
