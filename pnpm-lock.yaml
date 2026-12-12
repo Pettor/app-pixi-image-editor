@@ -375,8 +375,8 @@ catalogs:
       specifier: 20.2.1
       version: 20.2.1
     react-intl:
-      specifier: 12.2.2
-      version: 12.2.2
+      specifier: 12.2.3
+      version: 12.2.3
 
 overrides:
   '@tanstack/react-query': 5.108.4
@@ -508,7 +508,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-intl:
         specifier: catalog:ui
-        version: 12.2.2(@types/react@19.3.3)(react@19.3.1)
+        version: 12.2.3(@types/react@19.3.3)(react@19.3.1)
     devDependencies:
       '@config/eslint':
         specifier: workspace:*
@@ -632,7 +632,7 @@ importers:
         version: 20.2.1(@types/react@19.3.3)(react@19.3.1)
       react-intl:
         specifier: catalog:ui
-        version: 12.2.2(@types/react@19.3.3)(react@19.3.1)
+        version: 12.2.3(@types/react@19.3.3)(react@19.3.1)
     devDependencies:
       '@config/eslint':
         specifier: workspace:*
@@ -5637,8 +5637,8 @@ packages:
       '@types/react':
         optional: true
 
-  react-intl@12.2.2:
-    resolution: {integrity: sha512-98Cf56W6JvChOHLdqgPi5PenkptaBh364rDbt/bUAHSAdFTVTrwvYYyVUvAxI0IoHTFwtQgHhMuMoYYY7LRdRg==}
+  react-intl@12.2.3:
+    resolution: {integrity: sha512-I/92NzqT4xrBe78r/cRfAjYnaMMI76bI9vriMu3ZOFQUg32bttsQKvbQHuu4cJ7xWK60WAngv/irnx5boDTA3g==}
     peerDependencies:
       '@types/react': '>=18.0.0'
       react: 19.3.1
@@ -11367,7 +11367,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  react-intl@12.2.2(@types/react@19.3.3)(react@19.3.1):
+  react-intl@12.2.3(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       '@formatjs/icu-messageformat-parser': 3.5.23
       '@formatjs/intl': 6.2.1
