@@ -360,8 +360,8 @@ catalogs:
       version: 1.170.1
   ui:
     '@fontsource/rubik':
-      specifier: 5.3.0
-      version: 5.3.0
+      specifier: 5.3.1
+      version: 5.3.1
     '@heroicons/react':
       specifier: 2.2.0
       version: 2.2.0
@@ -496,7 +496,7 @@ importers:
         version: link:../../configs/tailwind
       '@fontsource/rubik':
         specifier: catalog:ui
-        version: 5.3.0
+        version: 5.3.1
       '@package/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -578,7 +578,7 @@ importers:
     dependencies:
       '@fontsource/rubik':
         specifier: catalog:ui
-        version: 5.3.0
+        version: 5.3.1
       '@heroicons/react':
         specifier: catalog:ui
         version: 2.2.0(react@19.3.1)
@@ -1764,8 +1764,8 @@ packages:
     resolution: {integrity: sha512-3RQHgEtvL1Frl/d1cSreo7qhJ3Gk1OdNUai/CtZ8G+wYeRQnJih3s9xJ9/kgYekPQRdwgh0HXRPqMlzWGwivIQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || ^23.5.0 || >=24.0.0, npm: '>=10'}
 
-  '@fontsource/rubik@5.3.0':
-    resolution: {integrity: sha512-Nks2mn7vlE1jZVHuVgoKU2Ejqjvd+GJzLRdraCjo1xc79oo7O6vJ8pcvSfmKPGX3/Ln7nt09XWFzPeu2jWf0xQ==}
+  '@fontsource/rubik@5.3.1':
+    resolution: {integrity: sha512-QU6umDA1tqXYF9ryLhGa7VzA2BIV6fsALfEICmj4B89N+x4cT9utW07gm1JE0raPl3FqPfbnrXoLUGEKNaiksA==}
 
   '@formatjs/fast-memoize@3.1.8':
     resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
@@ -7394,7 +7394,7 @@ snapshots:
 
   '@faker-js/faker@10.6.0': {}
 
-  '@fontsource/rubik@5.3.0': {}
+  '@fontsource/rubik@5.3.1': {}
 
   '@formatjs/fast-memoize@3.1.8': {}
 
