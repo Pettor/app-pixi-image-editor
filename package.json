@@ -44,7 +44,7 @@
     "@types/node": "26.6.11",
     "fast-xml-parser": "5.12.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "move-cli": "catalog:dev",
     "nyc": "catalog:dev",
     "prettier": "3.10.2",
@@ -52,7 +52,7 @@
     "rimraf": "catalog:dev",
     "sherif": "1.13.0",
     "tsup": "9.0.0",
-    "turbo": "2.11.13",
+    "turbo": "2.11.14",
     "typescript": "catalog:dev"
   },
   "lint-staged": {
