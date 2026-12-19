@@ -379,8 +379,8 @@ catalogs:
       version: 12.2.3
 
 overrides:
-  '@tanstack/react-query': 5.108.6
-  '@tanstack/query-core': 5.108.6
+  '@tanstack/react-query': 5.108.7
+  '@tanstack/query-core': 5.108.7
   react: 19.3.1
   react-dom: 19.3.1
   ajv@8: ^8.18.0
