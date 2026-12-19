@@ -1,0 +1,38 @@
+{
+  "components": {
+    "icons-social-github": {
+      "id": "icons-social-github",
+      "name": "GithubIcon",
+      "path": "../web/src/components/icons/social/SocialIcons.stories.tsx",
+      "import": "import { GithubIcon } from './GithubIcon';\nimport { LinkedInIcon } from './LinkedInIcon';",
+      "stories": {
+        "icons-social-github--default": {
+          "id": "icons-social-github--default",
+          "name": "Default",
+          "snippet": "const Default = () => <GithubIcon />;",
+          "template": [
+            "const Default = () => <GithubIcon",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "icons-social-github--linked-in": {
+          "id": "icons-social-github--linked-in",
+          "name": "Linked In",
+          "snippet": "const LinkedIn = () => <LinkedInIcon />;",
+          "template": [
+            "const LinkedIn = () => <LinkedInIcon />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

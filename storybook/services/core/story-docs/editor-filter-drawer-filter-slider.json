@@ -1,0 +1,277 @@
+{
+  "components": {
+    "editor-filter-drawer-filter-slider": {
+      "id": "editor-filter-drawer-filter-slider",
+      "name": "Component",
+      "path": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.stories.tsx",
+      "import": "import { FilterSlider as Component } from './FilterSlider';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "editor-filter-drawer-filter-slider--default": {
+          "id": "editor-filter-drawer-filter-slider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    label=\"Brightness\"\n    resetLabel=\"Reset\"\n    value={1}\n    min={0}\n    max={2}\n    step={0.1}\n    rangeClassName=\"range-primary\"\n    ariaLabel=\"Brightness\"\n    onReset={fn()}\n    onChange={fn()}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Brightness\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resetLabel",
+              "text": "\n    resetLabel=\"Reset\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeClassName",
+              "text": "\n    rangeClassName=\"range-primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Brightness\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": "\n    onReset={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "resetLabel",
+                "value",
+                "min",
+                "max",
+                "step",
+                "rangeClassName",
+                "ariaLabel",
+                "onReset",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer-filter-slider--at-minimum": {
+          "id": "editor-filter-drawer-filter-slider--at-minimum",
+          "name": "At Minimum",
+          "snippet": "const AtMinimum = () => (\n  <Component\n    label=\"Brightness\"\n    resetLabel=\"Reset\"\n    value={0}\n    min={0}\n    max={2}\n    step={0.1}\n    rangeClassName=\"range-primary\"\n    ariaLabel=\"Brightness\"\n    onReset={fn()}\n    onChange={fn()}\n  />\n);",
+          "template": [
+            "const AtMinimum = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Brightness\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resetLabel",
+              "text": "\n    resetLabel=\"Reset\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeClassName",
+              "text": "\n    rangeClassName=\"range-primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Brightness\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": "\n    onReset={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "resetLabel",
+                "value",
+                "min",
+                "max",
+                "step",
+                "rangeClassName",
+                "ariaLabel",
+                "onReset",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer-filter-slider--at-maximum": {
+          "id": "editor-filter-drawer-filter-slider--at-maximum",
+          "name": "At Maximum",
+          "snippet": "const AtMaximum = () => (\n  <Component\n    label=\"Brightness\"\n    resetLabel=\"Reset\"\n    value={2}\n    min={0}\n    max={2}\n    step={0.1}\n    rangeClassName=\"range-primary\"\n    ariaLabel=\"Brightness\"\n    onReset={fn()}\n    onChange={fn()}\n  />\n);",
+          "template": [
+            "const AtMaximum = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Brightness\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resetLabel",
+              "text": "\n    resetLabel=\"Reset\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeClassName",
+              "text": "\n    rangeClassName=\"range-primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ariaLabel",
+              "text": "\n    ariaLabel=\"Brightness\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": "\n    onReset={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "resetLabel",
+                "value",
+                "min",
+                "max",
+                "step",
+                "rangeClassName",
+                "ariaLabel",
+                "onReset",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

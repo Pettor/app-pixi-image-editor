@@ -1,0 +1,91 @@
+{
+  "components": {
+    "views-editor": {
+      "id": "views-editor",
+      "name": "Component",
+      "path": "../web/src/views/editor/EditorView.stories.tsx",
+      "import": "import { EditorView as Component } from './EditorView';\nimport CardImageSrc from '~/assets/images/card-image.jpg';",
+      "stories": {
+        "views-editor--fullscreen": {
+          "id": "views-editor--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => (\n  <Component\n    url={CardImageSrc}\n    appdrawerProps={{\n      themeSwitchProps: { mode: \"light\", onSwitch: () => {} },\n      onNewImage: () => {},\n      onSaveImage: () => {},\n    }}\n    onBack={() => {}}\n  />\n);",
+          "template": [
+            "const Fullscreen = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n    url={CardImageSrc}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appdrawerProps",
+              "text": "\n    appdrawerProps={{\n      themeSwitchProps: { mode: \"light\", onSwitch: () => {} },\n      onNewImage: () => {},\n      onSaveImage: () => {},\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": "\n    onBack={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "url",
+                "appdrawerProps",
+                "onBack"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-editor--phone": {
+          "id": "views-editor--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    url={CardImageSrc}\n    appdrawerProps={{\n      themeSwitchProps: { mode: \"light\", onSwitch: () => {} },\n      onNewImage: () => {},\n      onSaveImage: () => {},\n    }}\n    onBack={() => {}}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": "\n    url={CardImageSrc}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appdrawerProps",
+              "text": "\n    appdrawerProps={{\n      themeSwitchProps: { mode: \"light\", onSwitch: () => {} },\n      onNewImage: () => {},\n      onSaveImage: () => {},\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": "\n    onBack={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "url",
+                "appdrawerProps",
+                "onBack"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

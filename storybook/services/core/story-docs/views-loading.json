@@ -1,0 +1,47 @@
+{
+  "components": {
+    "views-loading": {
+      "id": "views-loading",
+      "name": "Component",
+      "path": "../web/src/views/loading/LoadingView.stories.tsx",
+      "import": "import { LoadingView as Component } from './LoadingView';",
+      "stories": {
+        "views-loading--fullscreen": {
+          "id": "views-loading--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => <Component />;",
+          "template": [
+            "const Fullscreen = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "views-loading--phone": {
+          "id": "views-loading--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

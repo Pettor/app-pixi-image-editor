@@ -1,0 +1,216 @@
+{
+  "components": {
+    "editor-app-drawer": {
+      "id": "editor-app-drawer",
+      "path": "../web/src/components/editor/drawer/app-drawer/AppDrawer.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AppDrawer",
+        "exportName": "AppDrawer",
+        "filePath": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+              }
+            ]
+          },
+          "themeSwitchProps": {
+            "name": "themeSwitchProps",
+            "required": true,
+            "type": {
+              "name": "ThemeSwitchProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+              }
+            ]
+          },
+          "onNewImage": {
+            "name": "onNewImage",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+              }
+            ]
+          },
+          "onSaveImage": {
+            "name": "onSaveImage",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+              }
+            ]
+          },
+          "onAbout": {
+            "name": "onAbout",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/app-drawer/AppDrawer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "themeSwitchProps": {
+          "name": "themeSwitchProps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ThemeSwitchProps"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeSwitchProps"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onNewImage": {
+          "name": "onNewImage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSaveImage": {
+          "name": "onSaveImage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onAbout": {
+          "name": "onAbout",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

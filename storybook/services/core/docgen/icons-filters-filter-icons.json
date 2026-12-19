@@ -1,0 +1,17 @@
+{
+  "components": {
+    "icons-filters-filter-icons": {
+      "id": "icons-filters-filter-icons",
+      "path": "../web/src/components/icons/filters/FilterIcons.stories.tsx",
+      "name": "BlurIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BlurIcon",
+        "exportName": "BlurIcon",
+        "filePath": "../web/src/components/icons/filters/BlurIcon.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

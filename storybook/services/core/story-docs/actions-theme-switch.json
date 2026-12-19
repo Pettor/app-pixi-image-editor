@@ -1,0 +1,77 @@
+{
+  "components": {
+    "actions-theme-switch": {
+      "id": "actions-theme-switch",
+      "name": "Component",
+      "path": "../web/src/components/actions/theme-switch/ThemeSwitch.stories.tsx",
+      "import": "import { ThemeSwitch as Component } from './ThemeSwitch';",
+      "stories": {
+        "actions-theme-switch--light": {
+          "id": "actions-theme-switch--light",
+          "name": "Light",
+          "snippet": "const Light = () => <Component mode=\"light\" onSwitch={() => {}} />;",
+          "template": [
+            "const Light = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwitch",
+              "text": " onSwitch={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSwitch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-theme-switch--dark": {
+          "id": "actions-theme-switch--dark",
+          "name": "Dark",
+          "snippet": "const Dark = () => <Component mode=\"dark\" onSwitch={() => {}} />;",
+          "template": [
+            "const Dark = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwitch",
+              "text": " onSwitch={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSwitch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

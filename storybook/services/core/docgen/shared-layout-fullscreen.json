@@ -1,0 +1,214 @@
+{
+  "components": {
+    "shared-layout-fullscreen": {
+      "id": "shared-layout-fullscreen",
+      "path": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FullscreenLayout",
+        "exportName": "FullscreenLayout",
+        "filePath": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx",
+        "props": {
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FullscreenLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FullscreenLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FullscreenLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FullscreenLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FullscreenLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FullscreenLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FullscreenLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FullscreenLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+              }
+            ]
+          },
+          "onGithubClick": {
+            "name": "onGithubClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SocialLinkProps",
+              "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SocialLinkProps",
+                "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+              }
+            ]
+          },
+          "onLinkedInClick": {
+            "name": "onLinkedInClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SocialLinkProps",
+              "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SocialLinkProps",
+                "fileName": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "container": {
+          "name": "container",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onGithubClick": {
+          "name": "onGithubClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onLinkedInClick": {
+          "name": "onLinkedInClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

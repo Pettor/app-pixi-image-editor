@@ -1,0 +1,109 @@
+{
+  "components": {
+    "shared-branding-logo-full": {
+      "id": "shared-branding-logo-full",
+      "name": "Component",
+      "path": "../../packages/ui/src/Branding/LogoFull/LogoFull.stories.tsx",
+      "import": "import { LogoFull as Component } from '@package/ui';",
+      "stories": {
+        "shared-branding-logo-full--full-small": {
+          "id": "shared-branding-logo-full--full-small",
+          "name": "Full Small",
+          "snippet": "const FullSmall = () => <Component appName=\"My App\" size=\"small\" />;",
+          "template": [
+            "const FullSmall = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"My App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-branding-logo-full--full-medium": {
+          "id": "shared-branding-logo-full--full-medium",
+          "name": "Full Medium",
+          "snippet": "const FullMedium = () => <Component appName=\"My App\" size=\"medium\" />;",
+          "template": [
+            "const FullMedium = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"My App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"medium\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-branding-logo-full--full-large": {
+          "id": "shared-branding-logo-full--full-large",
+          "name": "Full Large",
+          "snippet": "const FullLarge = () => <Component appName=\"My App\" size=\"large\" />;",
+          "template": [
+            "const FullLarge = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"My App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

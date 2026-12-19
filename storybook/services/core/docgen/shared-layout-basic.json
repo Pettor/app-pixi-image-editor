@@ -1,0 +1,117 @@
+{
+  "components": {
+    "shared-layout-basic": {
+      "id": "shared-layout-basic",
+      "path": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BasicLayout",
+        "exportName": "BasicLayout",
+        "filePath": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasicLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasicLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx"
+              }
+            ]
+          },
+          "backgroundElement": {
+            "name": "backgroundElement",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasicLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasicLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BasicLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BasicLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "backgroundElement": {
+          "name": "backgroundElement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

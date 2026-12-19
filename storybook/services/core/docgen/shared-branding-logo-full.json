@@ -1,0 +1,106 @@
+{
+  "components": {
+    "shared-branding-logo-full": {
+      "id": "shared-branding-logo-full",
+      "path": "../../packages/ui/src/Branding/LogoFull/LogoFull.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LogoFull",
+        "exportName": "LogoFull",
+        "filePath": "../../packages/ui/src/Branding/LogoFull/LogoFull.tsx",
+        "props": {
+          "appName": {
+            "name": "appName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LogoFullProps",
+              "fileName": "../../packages/ui/src/Branding/LogoFull/LogoFull.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LogoFullProps",
+                "fileName": "../../packages/ui/src/Branding/LogoFull/LogoFull.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"large\""
+            },
+            "parent": {
+              "name": "LogoFullProps",
+              "fileName": "../../packages/ui/src/Branding/LogoFull/LogoFull.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LogoFullProps",
+                "fileName": "../../packages/ui/src/Branding/LogoFull/LogoFull.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "appName": {
+          "name": "appName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "\"large\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

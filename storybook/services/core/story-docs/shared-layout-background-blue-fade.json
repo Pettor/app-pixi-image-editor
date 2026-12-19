@@ -1,0 +1,38 @@
+{
+  "components": {
+    "shared-layout-background-blue-fade": {
+      "id": "shared-layout-background-blue-fade",
+      "name": "BlueFadeBackground",
+      "path": "../../packages/ui/src/Layout/Background/Background.stories.tsx",
+      "import": "import { BlueFadeBackground, GridBackground } from '@package/ui';",
+      "stories": {
+        "shared-layout-background-blue-fade--default": {
+          "id": "shared-layout-background-blue-fade--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BlueFadeBackground />;",
+          "template": [
+            "const Default = () => <BlueFadeBackground",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-layout-background-blue-fade--grid-background-story": {
+          "id": "shared-layout-background-blue-fade--grid-background-story",
+          "name": "Grid Background",
+          "snippet": "const GridBackgroundStory = () => <GridBackground />;",
+          "template": [
+            "const GridBackgroundStory = () => <GridBackground />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

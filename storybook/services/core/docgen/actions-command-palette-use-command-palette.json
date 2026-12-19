@@ -1,0 +1,14 @@
+{
+  "components": {
+    "actions-command-palette-use-command-palette": {
+      "id": "actions-command-palette-use-command-palette",
+      "path": "../web/src/components/actions/command-palette/UseCommandPalette.stories.tsx",
+      "name": "Wrapper",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"Wrapper\" component.\n../web/src/components/actions/command-palette/UseCommandPalette.stories.tsx: (33:0)\n> 33 | const meta: Meta<typeof Wrapper> = {\n     | ^\n\n../web/src/components/actions/command-palette/UseCommandPalette.stories.tsx:\nimport type { ReactElement } from \"react\";\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\nimport { Provider } from \"jotai\";\nimport { expect } from \"storybook/test\";\nimport { useCommandPalette } from \"./UseCommandPalette\";\n\nfunction UseCommandPaletteHarness(): ReactElement {\n  const { isOpen, open, close, toggle } = useCommandPalette();\n  return (\n    <div>\n      <span data-testid=\"is-open\">{String(isOpen)}</span>\n      <button data-testid=\"btn-open\" onClick={open}>\n        Open\n      </button>\n      <button data-testid=\"btn-close\" onClick={close}>\n        Close\n      </button>\n      <button data-testid=\"btn-toggle\" onClick={toggle}>\n        Toggle\n      </button>\n    </div>\n  );\n}\n\nfunction Wrapper(): ReactElement {\n  return (\n    <Provider>\n      <UseCommandPaletteHarness />\n    </Provider>\n  );\n}\n\nconst meta: Meta<typeof Wrapper> = {\n  component: Wrapper,\n  title: \"Actions/Command Palette/Use Command Palette\",\n  tags: [\"autodocs\"],\n};\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {\n  play: async ({ canvas }) => {\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n  },\n} satisfies Story;\n\nexport const OpenAndClose: Story = {\n  play: async ({ canvas, userEvent }) => {\n    await userEvent.click(canvas.getByTestId(\"btn-open\"));\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"true\");\n\n    await userEvent.click(canvas.getByTestId(\"btn-close\"));\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n  },\n} satisfies Story;\n\nexport const ToggleState: Story = {\n  play: async ({ canvas, userEvent }) => {\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n\n    await userEvent.click(canvas.getByTestId(\"btn-toggle\"));\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"true\");\n\n    await userEvent.click(canvas.getByTestId(\"btn-toggle\"));\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n  },\n} satisfies Story;\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "views-loading": {
+      "id": "views-loading",
+      "path": "../web/src/views/loading/LoadingView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoadingView",
+        "exportName": "LoadingView",
+        "filePath": "../web/src/views/loading/LoadingView.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

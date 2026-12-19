@@ -1,0 +1,38 @@
+{
+  "components": {
+    "input-dropzone": {
+      "id": "input-dropzone",
+      "name": "Component",
+      "path": "../web/src/components/input/dropzone/Dropzone.stories.tsx",
+      "import": "import { Dropzone as Component } from './Dropzone';",
+      "stories": {
+        "input-dropzone--default": {
+          "id": "input-dropzone--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component onDrop={() => {}} />;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onDrop",
+              "text": " onDrop={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onDrop"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,150 @@
+{
+  "components": {
+    "editor-toolbar-zoom": {
+      "id": "editor-toolbar-zoom",
+      "path": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToolbarZoom",
+        "exportName": "ToolbarZoom",
+        "filePath": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx",
+        "props": {
+          "zoom": {
+            "name": "zoom",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarZoomProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarZoomProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+              }
+            ]
+          },
+          "onZoomIn": {
+            "name": "onZoomIn",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarZoomProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarZoomProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+              }
+            ]
+          },
+          "onZoomOut": {
+            "name": "onZoomOut",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarZoomProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarZoomProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+              }
+            ]
+          },
+          "onResetZoom": {
+            "name": "onResetZoom",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarZoomProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarZoomProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "zoom": {
+          "name": "zoom",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onZoomIn": {
+          "name": "onZoomIn",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onZoomOut": {
+          "name": "onZoomOut",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onResetZoom": {
+          "name": "onResetZoom",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

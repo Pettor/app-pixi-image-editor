@@ -1,0 +1,91 @@
+{
+  "components": {
+    "views-home": {
+      "id": "views-home",
+      "name": "Component",
+      "path": "../web/src/views/home/HomeView.stories.tsx",
+      "import": "import { HomeView as Component } from './HomeView';",
+      "stories": {
+        "views-home--fullscreen": {
+          "id": "views-home--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => (\n  <Component\n    themeSwitchProps={{ mode: \"light\", onSwitch: () => {} }}\n    socialLinkProps={{ onGithubClick: () => {}, onLinkedInClick: () => {} }}\n    onDrop={() => {}}\n  />\n);",
+          "template": [
+            "const Fullscreen = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "themeSwitchProps",
+              "text": "\n    themeSwitchProps={{ mode: \"light\", onSwitch: () => {} }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "socialLinkProps",
+              "text": "\n    socialLinkProps={{ onGithubClick: () => {}, onLinkedInClick: () => {} }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDrop",
+              "text": "\n    onDrop={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "themeSwitchProps",
+                "socialLinkProps",
+                "onDrop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home--phone": {
+          "id": "views-home--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    themeSwitchProps={{ mode: \"light\", onSwitch: () => {} }}\n    socialLinkProps={{ onGithubClick: () => {}, onLinkedInClick: () => {} }}\n    onDrop={() => {}}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "themeSwitchProps",
+              "text": "\n    themeSwitchProps={{ mode: \"light\", onSwitch: () => {} }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "socialLinkProps",
+              "text": "\n    socialLinkProps={{ onGithubClick: () => {}, onLinkedInClick: () => {} }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDrop",
+              "text": "\n    onDrop={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "themeSwitchProps",
+                "socialLinkProps",
+                "onDrop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,95 @@
+{
+  "components": {
+    "shared-navigation-navbar": {
+      "id": "shared-navigation-navbar",
+      "name": "Component",
+      "path": "../../packages/ui/src/Navigation/Navbar/Navbar.stories.tsx",
+      "import": "import { Navbar as Component, StorybookNavbarContentComponent } from '@package/ui';",
+      "stories": {
+        "shared-navigation-navbar--standard": {
+          "id": "shared-navigation-navbar--standard",
+          "name": "Standard",
+          "snippet": "const Standard = () => <Component title=\"This is a Header\" />;",
+          "template": [
+            "const Standard = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a Header\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-navigation-navbar--with-components": {
+          "id": "shared-navigation-navbar--with-components",
+          "name": "With Components",
+          "snippet": "const WithComponents = () => (\n  <Component\n    title=\"This is a Header\"\n    endElement={<StorybookNavbarContentComponent />}\n  />\n);",
+          "template": [
+            "const WithComponents = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"This is a Header\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endElement",
+              "text": "\n    endElement={<StorybookNavbarContentComponent />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "endElement"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shared-navigation-navbar--with-scroll-interaction": {
+          "id": "shared-navigation-navbar--with-scroll-interaction",
+          "name": "With Scroll Interaction",
+          "snippet": "const WithScrollInteraction = () => <Component title=\"This is a Header\" />;",
+          "template": [
+            "const WithScrollInteraction = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a Header\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

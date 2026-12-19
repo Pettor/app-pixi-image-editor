@@ -1,0 +1,248 @@
+{
+  "components": {
+    "editor-toolbar-tools": {
+      "id": "editor-toolbar-tools",
+      "path": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToolbarTools",
+        "exportName": "ToolbarTools",
+        "filePath": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx",
+        "props": {
+          "lock": {
+            "name": "lock",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          },
+          "showFitScreen": {
+            "name": "showFitScreen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          },
+          "onToggleFilterMenu": {
+            "name": "onToggleFilterMenu",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          },
+          "onSwapLock": {
+            "name": "onSwapLock",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          },
+          "onRotate": {
+            "name": "onRotate",
+            "required": true,
+            "type": {
+              "name": "(value: \"rotate-left\" | \"rotate-right\") => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          },
+          "onFlip": {
+            "name": "onFlip",
+            "required": true,
+            "type": {
+              "name": "(value: \"flip-horizontal\" | \"flip-vertical\") => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          },
+          "onAdjustZoom": {
+            "name": "onAdjustZoom",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarToolsProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarToolsProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "lock": {
+          "name": "lock",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "showFitScreen": {
+          "name": "showFitScreen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onToggleFilterMenu": {
+          "name": "onToggleFilterMenu",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSwapLock": {
+          "name": "onSwapLock",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onRotate": {
+          "name": "onRotate",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: \"rotate-left\" | \"rotate-right\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: \"rotate-left\" | \"rotate-right\") => void"
+            }
+          }
+        },
+        "onFlip": {
+          "name": "onFlip",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: \"flip-horizontal\" | \"flip-vertical\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: \"flip-horizontal\" | \"flip-vertical\") => void"
+            }
+          }
+        },
+        "onAdjustZoom": {
+          "name": "onAdjustZoom",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

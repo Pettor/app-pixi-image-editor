@@ -1,0 +1,374 @@
+{
+  "components": {
+    "editor-filter-drawer-filter-slider": {
+      "id": "editor-filter-drawer-filter-slider",
+      "path": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FilterSlider",
+        "exportName": "FilterSlider",
+        "filePath": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "resetLabel": {
+            "name": "resetLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "rangeClassName": {
+            "name": "rangeClassName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "onReset": {
+            "name": "onReset",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterSliderProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterSliderProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/filter-slider/FilterSlider.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "resetLabel": {
+          "name": "resetLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rangeClassName": {
+          "name": "rangeClassName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onReset": {
+          "name": "onReset",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
