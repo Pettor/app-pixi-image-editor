@@ -372,8 +372,8 @@ catalogs:
       specifier: 5.8.3
       version: 5.8.3
     react-dropzone:
-      specifier: 20.2.1
-      version: 20.2.1
+      specifier: 20.2.2
+      version: 20.2.2
     react-intl:
       specifier: 12.2.3
       version: 12.2.3
@@ -629,7 +629,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-dropzone:
         specifier: catalog:ui
-        version: 20.2.1(@types/react@19.3.3)(react@19.3.1)
+        version: 20.2.2(@types/react@19.3.3)(react@19.3.1)
       react-intl:
         specifier: catalog:ui
         version: 12.2.3(@types/react@19.3.3)(react@19.3.1)
@@ -5424,8 +5424,8 @@ packages:
     peerDependencies:
       react: 19.3.1
 
-  react-dropzone@20.2.1:
-    resolution: {integrity: sha512-8ldzI42a+iz6jlC5t0HoOO5ce65dU8ZGo8ZpesL2E57JByC8LBUieMrkGj97YYfgMaYKwkhpkfYxKOCKAekywA==}
+  react-dropzone@20.2.2:
+    resolution: {integrity: sha512-Mr5Chk/vtCe0e3LeNMrpq2GDHrl/aNCQrmAfw1kzpJaBt6nMYvyzpFjIt2lUGGOjKpzt9Az9C9YaPyOMBdQFAw==}
     engines: {node: '>= 22'}
     peerDependencies:
       '@types/react': '*'
@@ -9722,7 +9722,7 @@ snapshots:
 
   filelist@1.0.6:
     dependencies:
-      minimatch: 11.0.5
+      minimatch: 11.0.18
 
   find-cache-dir@3.3.2:
     dependencies:
@@ -10850,7 +10850,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-dropzone@20.2.1(@types/react@19.3.3)(react@19.3.1):
+  react-dropzone@20.2.2(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       attr-accept: 4.0.1
       file-selector: 5.0.3
