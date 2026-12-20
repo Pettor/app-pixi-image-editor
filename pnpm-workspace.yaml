@@ -137,7 +137,7 @@ catalogs:
     '@formatjs/cli': 6.23.4
     cross-env: 10.1.0
     move-cli: 2.0.0
-    rimraf: 6.1.4
+    rimraf: 6.1.5
     style-dictionary: 5.8.0
     workbox-window: 7.4.1
 allowBuilds:
