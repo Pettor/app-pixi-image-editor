@@ -71,7 +71,7 @@ catalogs:
     clsx: 2.1.1
     daisyui: 5.8.3
     framer-motion: 15.0.2
-    react-dropzone: 20.2.1
+    react-dropzone: 20.2.2
     react-intl: 12.2.3
   state:
     immer: 11.2.14
