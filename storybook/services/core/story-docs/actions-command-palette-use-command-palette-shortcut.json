@@ -1,0 +1,47 @@
+{
+  "components": {
+    "actions-command-palette-use-command-palette-shortcut": {
+      "id": "actions-command-palette-use-command-palette-shortcut",
+      "name": "Wrapper",
+      "path": "../web/src/components/actions/command-palette/UseCommandPaletteShortcut.stories.tsx",
+      "import": "import { Provider } from 'jotai';",
+      "stories": {
+        "actions-command-palette-use-command-palette-shortcut--default": {
+          "id": "actions-command-palette-use-command-palette-shortcut--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Wrapper />;",
+          "template": [
+            "const Default = () => <Wrapper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-use-command-palette-shortcut--ctrl-k-toggles": {
+          "id": "actions-command-palette-use-command-palette-shortcut--ctrl-k-toggles",
+          "name": "Ctrl K Toggles",
+          "snippet": "const CtrlKToggles = () => <Wrapper />;",
+          "template": [
+            "const CtrlKToggles = () => <Wrapper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

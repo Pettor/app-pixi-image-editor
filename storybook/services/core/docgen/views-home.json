@@ -1,0 +1,123 @@
+{
+  "components": {
+    "views-home": {
+      "id": "views-home",
+      "path": "../web/src/views/home/HomeView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeView",
+        "exportName": "HomeView",
+        "filePath": "../web/src/views/home/HomeView.tsx",
+        "props": {
+          "themeSwitchProps": {
+            "name": "themeSwitchProps",
+            "required": true,
+            "type": {
+              "name": "ThemeSwitchProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeViewProps",
+              "fileName": "../web/src/views/home/HomeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeViewProps",
+                "fileName": "../web/src/views/home/HomeView.tsx"
+              }
+            ]
+          },
+          "socialLinkProps": {
+            "name": "socialLinkProps",
+            "required": true,
+            "type": {
+              "name": "SocialLinkProps"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "HomeViewProps",
+              "fileName": "../web/src/views/home/HomeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeViewProps",
+                "fileName": "../web/src/views/home/HomeView.tsx"
+              }
+            ]
+          },
+          "onDrop": {
+            "name": "onDrop",
+            "required": true,
+            "type": {
+              "name": "(acceptedFiles: File[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeViewProps",
+              "fileName": "../web/src/views/home/HomeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeViewProps",
+                "fileName": "../web/src/views/home/HomeView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "themeSwitchProps": {
+          "name": "themeSwitchProps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ThemeSwitchProps"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeSwitchProps"
+            }
+          }
+        },
+        "socialLinkProps": {
+          "name": "socialLinkProps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SocialLinkProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SocialLinkProps"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onDrop": {
+          "name": "onDrop",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(acceptedFiles: File[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(acceptedFiles: File[]) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

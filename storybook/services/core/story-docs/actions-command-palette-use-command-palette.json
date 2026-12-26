@@ -1,0 +1,64 @@
+{
+  "components": {
+    "actions-command-palette-use-command-palette": {
+      "id": "actions-command-palette-use-command-palette",
+      "name": "Wrapper",
+      "path": "../web/src/components/actions/command-palette/UseCommandPalette.stories.tsx",
+      "import": "import { Provider } from 'jotai';",
+      "stories": {
+        "actions-command-palette-use-command-palette--default": {
+          "id": "actions-command-palette-use-command-palette--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Wrapper />;",
+          "template": [
+            "const Default = () => <Wrapper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-use-command-palette--open-and-close": {
+          "id": "actions-command-palette-use-command-palette--open-and-close",
+          "name": "Open And Close",
+          "snippet": "const OpenAndClose = () => <Wrapper />;",
+          "template": [
+            "const OpenAndClose = () => <Wrapper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-use-command-palette--toggle-state": {
+          "id": "actions-command-palette-use-command-palette--toggle-state",
+          "name": "Toggle State",
+          "snippet": "const ToggleState = () => <Wrapper />;",
+          "template": [
+            "const ToggleState = () => <Wrapper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

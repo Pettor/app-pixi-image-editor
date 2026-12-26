@@ -1,0 +1,84 @@
+{
+  "components": {
+    "views-error": {
+      "id": "views-error",
+      "path": "../web/src/views/error/ErrorView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ErrorView",
+        "exportName": "ErrorView",
+        "filePath": "../web/src/views/error/ErrorView.tsx",
+        "props": {
+          "message": {
+            "name": "message",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorViewProps",
+              "fileName": "../web/src/views/error/ErrorView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorViewProps",
+                "fileName": "../web/src/views/error/ErrorView.tsx"
+              }
+            ]
+          },
+          "onBack": {
+            "name": "onBack",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorViewProps",
+              "fileName": "../web/src/views/error/ErrorView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ErrorViewProps",
+                "fileName": "../web/src/views/error/ErrorView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "message": {
+          "name": "message",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onBack": {
+          "name": "onBack",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "components": {
+    "actions-about-modal": {
+      "id": "actions-about-modal",
+      "name": "Component",
+      "path": "../web/src/components/actions/about-modal/AboutModal.stories.tsx",
+      "import": "import { AboutModal as Component } from './AboutModal';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "actions-about-modal--open": {
+          "id": "actions-about-modal--open",
+          "name": "Open",
+          "snippet": "const Open = () => <Component isOpen onClose={() => {}} />;",
+          "template": [
+            "const Open = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-about-modal--closed": {
+          "id": "actions-about-modal--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => <Component isOpen={false} onClose={() => {}} />;",
+          "template": [
+            "const Closed = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-about-modal--close-button": {
+          "id": "actions-about-modal--close-button",
+          "name": "Close Button",
+          "snippet": "const CloseButton = () => <Component isOpen onClose={fn()} />;",
+          "template": [
+            "const CloseButton = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-about-modal--phone": {
+          "id": "actions-about-modal--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component isOpen onClose={() => {}} />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

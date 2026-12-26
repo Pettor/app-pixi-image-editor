@@ -1,0 +1,46 @@
+{
+  "components": {
+    "shared-layout-navbar": {
+      "id": "shared-layout-navbar",
+      "name": "Component",
+      "path": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.stories.tsx",
+      "import": "import {\n  NavbarLayout as Component,\n  StorybookNavbarComponent,\n  StorybookTableContentComponent,\n} from '@package/ui';",
+      "stories": {
+        "shared-layout-navbar--navbar-layout": {
+          "id": "shared-layout-navbar--navbar-layout",
+          "name": "Navbar Layout",
+          "snippet": "function NavbarLayout() {\n  return (\n    <Component navbarElement={<StorybookNavbarComponent />} footer>\n      <StorybookTableContentComponent />\n    </Component>\n  );\n}",
+          "template": [
+            "function NavbarLayout() {\n  return (\n    <Component",
+            {
+              "kind": "attr",
+              "arg": "navbarElement",
+              "text": " navbarElement={<StorybookNavbarComponent />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": " footer",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "navbarElement",
+                "footer",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n      <StorybookTableContentComponent />\n    </Component>\n  );\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

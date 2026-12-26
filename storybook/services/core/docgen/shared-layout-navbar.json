@@ -1,0 +1,247 @@
+{
+  "components": {
+    "shared-layout-navbar": {
+      "id": "shared-layout-navbar",
+      "path": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavbarLayout",
+        "exportName": "NavbarLayout",
+        "filePath": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx",
+        "props": {
+          "navbarElement": {
+            "name": "navbarElement",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          },
+          "backgroundElement": {
+            "name": "backgroundElement",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          },
+          "footerText": {
+            "name": "footerText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          },
+          "footerCopyright": {
+            "name": "footerCopyright",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          },
+          "footerContent": {
+            "name": "footerContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarLayoutProps",
+              "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarLayoutProps",
+                "fileName": "../../packages/ui/src/Layout/NavbarLayout/NavbarLayout.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "navbarElement": {
+          "name": "navbarElement",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "backgroundElement": {
+          "name": "backgroundElement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "footerText": {
+          "name": "footerText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "footerCopyright": {
+          "name": "footerCopyright",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "footerContent": {
+          "name": "footerContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "editor-toolbar-menu": {
+      "id": "editor-toolbar-menu",
+      "path": "../web/src/components/editor/toolbar/toolbar-menu/ToolbarMenu.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToolbarMenu",
+        "exportName": "ToolbarMenu",
+        "filePath": "../web/src/components/editor/toolbar/toolbar-menu/ToolbarMenu.tsx",
+        "props": {
+          "onToggle": {
+            "name": "onToggle",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolbarMenuProps",
+              "fileName": "../web/src/components/editor/toolbar/toolbar-menu/ToolbarMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolbarMenuProps",
+                "fileName": "../web/src/components/editor/toolbar/toolbar-menu/ToolbarMenu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

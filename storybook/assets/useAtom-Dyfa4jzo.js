@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,t as n}from"./useSetAtom-g0Mv_pEb.js";import{n as r,t as i}from"./useAtomValue-C66YnqB1.js";function a(e,n){return[r(e,n),t(e,n)]}function o(){return(o=e((()=>{i(),n()})))()}export{a as n,o as t};

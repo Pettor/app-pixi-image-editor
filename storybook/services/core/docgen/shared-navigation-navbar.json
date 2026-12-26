@@ -1,0 +1,150 @@
+{
+  "components": {
+    "shared-navigation-navbar": {
+      "id": "shared-navigation-navbar",
+      "path": "../../packages/ui/src/Navigation/Navbar/Navbar.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Navbar",
+        "exportName": "Navbar",
+        "filePath": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarProps",
+              "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarProps",
+                "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+              }
+            ]
+          },
+          "centerElement": {
+            "name": "centerElement",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarProps",
+              "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarProps",
+                "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+              }
+            ]
+          },
+          "endElement": {
+            "name": "endElement",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarProps",
+              "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarProps",
+                "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+              }
+            ]
+          },
+          "startElement": {
+            "name": "startElement",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarProps",
+              "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarProps",
+                "fileName": "../../packages/ui/src/Navigation/Navbar/Navbar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "centerElement": {
+          "name": "centerElement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endElement": {
+          "name": "endElement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "startElement": {
+          "name": "startElement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

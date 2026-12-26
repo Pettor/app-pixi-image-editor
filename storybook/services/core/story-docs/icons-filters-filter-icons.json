@@ -1,0 +1,86 @@
+{
+  "components": {
+    "icons-filters-filter-icons": {
+      "id": "icons-filters-filter-icons",
+      "name": "BlurIcon",
+      "path": "../web/src/components/icons/filters/FilterIcons.stories.tsx",
+      "import": "import { BlurIcon } from './BlurIcon';\nimport { ContrastIcon } from './ContrastIcon';\nimport { DropletIcon } from './DropletIcon';\nimport { PixelateIcon } from './PixelateIcon';\nimport { RgbIcon } from './RgbIcon';\nimport { SparklesIcon } from './SparklesIcon';\nimport { SunDimIcon } from './SunDimIcon';\nimport { SunHighIcon } from './SunHighIcon';",
+      "stories": {
+        "icons-filters-filter-icons--blur": {
+          "id": "icons-filters-filter-icons--blur",
+          "name": "Blur",
+          "snippet": "const Blur = () => <BlurIcon />;",
+          "template": [
+            "const Blur = () => <BlurIcon",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "icons-filters-filter-icons--contrast": {
+          "id": "icons-filters-filter-icons--contrast",
+          "name": "Contrast",
+          "snippet": "const Contrast = () => <ContrastIcon />;",
+          "template": [
+            "const Contrast = () => <ContrastIcon />;"
+          ]
+        },
+        "icons-filters-filter-icons--droplet": {
+          "id": "icons-filters-filter-icons--droplet",
+          "name": "Droplet",
+          "snippet": "const Droplet = () => <DropletIcon />;",
+          "template": [
+            "const Droplet = () => <DropletIcon />;"
+          ]
+        },
+        "icons-filters-filter-icons--pixelate": {
+          "id": "icons-filters-filter-icons--pixelate",
+          "name": "Pixelate",
+          "snippet": "const Pixelate = () => <PixelateIcon />;",
+          "template": [
+            "const Pixelate = () => <PixelateIcon />;"
+          ]
+        },
+        "icons-filters-filter-icons--rgb": {
+          "id": "icons-filters-filter-icons--rgb",
+          "name": "Rgb",
+          "snippet": "const Rgb = () => <RgbIcon />;",
+          "template": [
+            "const Rgb = () => <RgbIcon />;"
+          ]
+        },
+        "icons-filters-filter-icons--sparkles": {
+          "id": "icons-filters-filter-icons--sparkles",
+          "name": "Sparkles",
+          "snippet": "const Sparkles = () => <SparklesIcon />;",
+          "template": [
+            "const Sparkles = () => <SparklesIcon />;"
+          ]
+        },
+        "icons-filters-filter-icons--sun-dim": {
+          "id": "icons-filters-filter-icons--sun-dim",
+          "name": "Sun Dim",
+          "snippet": "const SunDim = () => <SunDimIcon />;",
+          "template": [
+            "const SunDim = () => <SunDimIcon />;"
+          ]
+        },
+        "icons-filters-filter-icons--sun-high": {
+          "id": "icons-filters-filter-icons--sun-high",
+          "name": "Sun High",
+          "snippet": "const SunHigh = () => <SunHighIcon />;",
+          "template": [
+            "const SunHigh = () => <SunHighIcon />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

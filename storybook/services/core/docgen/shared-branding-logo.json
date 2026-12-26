@@ -1,0 +1,74 @@
+{
+  "components": {
+    "shared-branding-logo": {
+      "id": "shared-branding-logo",
+      "path": "../../packages/ui/src/Branding/Logo/Logo.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Logo",
+        "exportName": "Logo",
+        "filePath": "../../packages/ui/src/Branding/Logo/Logo.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"large\""
+            },
+            "parent": {
+              "name": "LogoProps",
+              "fileName": "../../packages/ui/src/Branding/Logo/Logo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LogoProps",
+                "fileName": "../../packages/ui/src/Branding/Logo/Logo.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "\"large\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "shared-icons-social": {
+      "id": "shared-icons-social",
+      "path": "../../packages/ui/src/Icons/Social/SocialIcons.stories.tsx",
+      "name": "Social",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n../../packages/ui/src/Icons/Social/SocialIcons.stories.tsx: (6:0)\n> 6 | const meta: Meta = {\n    | ^\n\n../../packages/ui/src/Icons/Social/SocialIcons.stories.tsx:\nimport type { ReactNode } from \"react\";\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\nimport { GithubIcon } from \"./GithubIcon\";\nimport { LinkedInIcon } from \"./LinkedInIcon\";\n\nconst meta: Meta = {\n  title: \"Shared/Icons/Social\",\n  tags: [\"autodocs\"],\n};\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nfunction render(children?: ReactNode) {\n  return <div className=\"h-8 w-8\">{children}</div>;\n}\n\nexport const Github: Story = {\n  render: (args) => render(<GithubIcon {...args} />),\n};\n\nexport const Linkedin: Story = {\n  render: (args) => render(<LinkedInIcon {...args} />),\n};\n"
+      }
+    }
+  }
+}

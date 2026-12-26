@@ -1,0 +1,118 @@
+{
+  "components": {
+    "shared-layout-fullscreen": {
+      "id": "shared-layout-fullscreen",
+      "name": "Component",
+      "path": "../../packages/ui/src/Layout/FullscreenLayout/FullscreenLayout.stories.tsx",
+      "import": "import { FullscreenLayout as Component, StorybookTableContentComponent } from '@package/ui';",
+      "stories": {
+        "shared-layout-fullscreen--default": {
+          "id": "shared-layout-fullscreen--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component><StorybookTableContentComponent /></Component>;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "<StorybookTableContentComponent />"
+            },
+            "</Component>;"
+          ]
+        },
+        "shared-layout-fullscreen--with-footer": {
+          "id": "shared-layout-fullscreen--with-footer",
+          "name": "With Footer",
+          "snippet": "const WithFooter = () => (\n  <Component footer onGithubClick={() => {}} onLinkedInClick={() => {}}>\n    <StorybookTableContentComponent />\n  </Component>\n);",
+          "template": [
+            "const WithFooter = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": " footer",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGithubClick",
+              "text": " onGithubClick={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLinkedInClick",
+              "text": " onLinkedInClick={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "footer",
+                "onGithubClick",
+                "onLinkedInClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <StorybookTableContentComponent />",
+              "space": "\n    "
+            },
+            "\n  </Component>\n);"
+          ]
+        },
+        "shared-layout-fullscreen--with-container": {
+          "id": "shared-layout-fullscreen--with-container",
+          "name": "With Container",
+          "snippet": "const WithContainer = () => (\n  <Component container>\n    <StorybookTableContentComponent />\n  </Component>\n);",
+          "template": [
+            "const WithContainer = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "container",
+              "text": " container",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "container",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <StorybookTableContentComponent />",
+              "space": "\n    "
+            },
+            "\n  </Component>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

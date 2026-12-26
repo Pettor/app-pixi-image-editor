@@ -1,0 +1,71 @@
+{
+  "components": {
+    "editor-toolbar-menu": {
+      "id": "editor-toolbar-menu",
+      "name": "Component",
+      "path": "../web/src/components/editor/toolbar/toolbar-menu/ToolbarMenu.stories.tsx",
+      "import": "import { ToolbarMenu as Component } from './ToolbarMenu';\nimport { Provider } from 'jotai';\nimport { ToolbarMenuController } from './ToolbarMenuController';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "editor-toolbar-menu--default": {
+          "id": "editor-toolbar-menu--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component onToggle={fn()} />;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onToggle",
+              "text": " onToggle={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onToggle"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "editor-toolbar-menu--with-interaction": {
+          "id": "editor-toolbar-menu--with-interaction",
+          "name": "With Interaction",
+          "snippet": "const WithInteraction = () => <Component onToggle={fn()} />;",
+          "template": [
+            "const WithInteraction = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onToggle",
+              "text": " onToggle={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onToggle"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "editor-toolbar-menu--controller-default": {
+          "id": "editor-toolbar-menu--controller-default",
+          "name": "Controller Default",
+          "snippet": "const ControllerDefault = () => <ToolbarMenuControllerWrapper />;",
+          "template": [
+            "const ControllerDefault = () => <ToolbarMenuControllerWrapper />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

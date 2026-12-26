@@ -1,0 +1,14 @@
+{
+  "components": {
+    "actions-command-palette-use-command-palette-shortcut": {
+      "id": "actions-command-palette-use-command-palette-shortcut",
+      "path": "../web/src/components/actions/command-palette/UseCommandPaletteShortcut.stories.tsx",
+      "name": "Wrapper",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"Wrapper\" component.\n../web/src/components/actions/command-palette/UseCommandPaletteShortcut.stories.tsx: (27:0)\n> 27 | const meta: Meta<typeof Wrapper> = {\n     | ^\n\n../web/src/components/actions/command-palette/UseCommandPaletteShortcut.stories.tsx:\nimport type { ReactElement } from \"react\";\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\nimport { Provider } from \"jotai\";\nimport { expect } from \"storybook/test\";\nimport { useCommandPalette } from \"./UseCommandPalette\";\nimport { useCommandPaletteShortcut } from \"./UseCommandPaletteShortcut\";\n\nfunction UseCommandPaletteShortcutHarness(): ReactElement {\n  const { isOpen } = useCommandPalette();\n  useCommandPaletteShortcut();\n  return (\n    <div>\n      <span data-testid=\"is-open\">{String(isOpen)}</span>\n      <button data-testid=\"btn\">Focusable</button>\n    </div>\n  );\n}\n\nfunction Wrapper(): ReactElement {\n  return (\n    <Provider>\n      <UseCommandPaletteShortcutHarness />\n    </Provider>\n  );\n}\n\nconst meta: Meta<typeof Wrapper> = {\n  component: Wrapper,\n  title: \"Actions/Command Palette/Use Command Palette Shortcut\",\n  tags: [\"autodocs\"],\n};\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const Default: Story = {\n  play: async ({ canvas }) => {\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n  },\n} satisfies Story;\n\n// Ctrl+K (Windows/Linux) or Cmd+K (Mac) toggles the palette open and closed.\nexport const CtrlKToggles: Story = {\n  play: async ({ canvas, userEvent }) => {\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n\n    await userEvent.click(canvas.getByTestId(\"btn\"));\n    await userEvent.keyboard(\"{Control>}k{/Control}\");\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"true\");\n\n    await userEvent.keyboard(\"{Control>}k{/Control}\");\n    await expect(canvas.getByTestId(\"is-open\")).toHaveTextContent(\"false\");\n  },\n} satisfies Story;\n"
+      }
+    }
+  }
+}

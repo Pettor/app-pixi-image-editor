@@ -1,0 +1,117 @@
+{
+  "components": {
+    "views-editor": {
+      "id": "views-editor",
+      "path": "../web/src/views/editor/EditorView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EditorView",
+        "exportName": "EditorView",
+        "filePath": "../web/src/views/editor/EditorView.tsx",
+        "props": {
+          "onBack": {
+            "name": "onBack",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EditorViewProps",
+              "fileName": "../web/src/views/editor/EditorView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EditorViewProps",
+                "fileName": "../web/src/views/editor/EditorView.tsx"
+              }
+            ]
+          },
+          "url": {
+            "name": "url",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageEditorWithImageProps",
+              "fileName": "../web/src/components/editor/Editor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImageEditorWithImageProps",
+                "fileName": "../web/src/components/editor/Editor.tsx"
+              }
+            ]
+          },
+          "appdrawerProps": {
+            "name": "appdrawerProps",
+            "required": true,
+            "type": {
+              "name": "Omit<AppDrawerProps, \"open\" | \"onClose\" | \"onAbout\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContentProps",
+              "fileName": "../web/src/components/editor/content/Content.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContentProps",
+                "fileName": "../web/src/components/editor/content/Content.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onBack": {
+          "name": "onBack",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "url": {
+          "name": "url",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "appdrawerProps": {
+          "name": "appdrawerProps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Omit<AppDrawerProps, \"open\" | \"onClose\" | \"onAbout\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<AppDrawerProps, \"open\" | \"onClose\" | \"onAbout\">"
+            }
+          }
+        }
+      }
+    }
+  }
+}

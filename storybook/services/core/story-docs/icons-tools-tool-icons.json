@@ -1,0 +1,70 @@
+{
+  "components": {
+    "icons-tools-tool-icons": {
+      "id": "icons-tools-tool-icons",
+      "name": "FitViewIcon",
+      "path": "../web/src/components/icons/tools/ToolIcons.stories.tsx",
+      "import": "import { FitViewIcon } from './FitViewIcon';\nimport { FlipHorizontalIcon } from './FlipHorizontalIcon';\nimport { FlipVerticalIcon } from './FlipVerticalIcon';\nimport { FullscreenIcon } from './FullscreenIcon';\nimport { RotateCcwIcon } from './RotateCcwIcon';\nimport { RotateCwIcon } from './RotateCwIcon';",
+      "stories": {
+        "icons-tools-tool-icons--fit-view": {
+          "id": "icons-tools-tool-icons--fit-view",
+          "name": "Fit View",
+          "snippet": "const FitView = () => <FitViewIcon />;",
+          "template": [
+            "const FitView = () => <FitViewIcon",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "icons-tools-tool-icons--flip-horizontal": {
+          "id": "icons-tools-tool-icons--flip-horizontal",
+          "name": "Flip Horizontal",
+          "snippet": "const FlipHorizontal = () => <FlipHorizontalIcon />;",
+          "template": [
+            "const FlipHorizontal = () => <FlipHorizontalIcon />;"
+          ]
+        },
+        "icons-tools-tool-icons--flip-vertical": {
+          "id": "icons-tools-tool-icons--flip-vertical",
+          "name": "Flip Vertical",
+          "snippet": "const FlipVertical = () => <FlipVerticalIcon />;",
+          "template": [
+            "const FlipVertical = () => <FlipVerticalIcon />;"
+          ]
+        },
+        "icons-tools-tool-icons--fullscreen": {
+          "id": "icons-tools-tool-icons--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => <FullscreenIcon />;",
+          "template": [
+            "const Fullscreen = () => <FullscreenIcon />;"
+          ]
+        },
+        "icons-tools-tool-icons--rotate-ccw": {
+          "id": "icons-tools-tool-icons--rotate-ccw",
+          "name": "Rotate Ccw",
+          "snippet": "const RotateCcw = () => <RotateCcwIcon />;",
+          "template": [
+            "const RotateCcw = () => <RotateCcwIcon />;"
+          ]
+        },
+        "icons-tools-tool-icons--rotate-cw": {
+          "id": "icons-tools-tool-icons--rotate-cw",
+          "name": "Rotate Cw",
+          "snippet": "const RotateCw = () => <RotateCwIcon />;",
+          "template": [
+            "const RotateCw = () => <RotateCwIcon />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

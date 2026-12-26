@@ -1,0 +1,124 @@
+{
+  "components": {
+    "actions-command-palette": {
+      "id": "actions-command-palette",
+      "path": "../web/src/components/actions/command-palette/CommandPalette.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CommandPalette",
+        "exportName": "CommandPalette",
+        "filePath": "../web/src/components/actions/command-palette/CommandPalette.tsx",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommandPaletteProps",
+              "fileName": "../web/src/components/actions/command-palette/CommandPalette.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommandPaletteProps",
+                "fileName": "../web/src/components/actions/command-palette/CommandPalette.tsx"
+              }
+            ]
+          },
+          "commands": {
+            "name": "commands",
+            "required": true,
+            "type": {
+              "name": "Command[]",
+              "element": {
+                "name": "Command"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommandPaletteProps",
+              "fileName": "../web/src/components/actions/command-palette/CommandPalette.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommandPaletteProps",
+                "fileName": "../web/src/components/actions/command-palette/CommandPalette.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommandPaletteProps",
+              "fileName": "../web/src/components/actions/command-palette/CommandPalette.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommandPaletteProps",
+                "fileName": "../web/src/components/actions/command-palette/CommandPalette.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "commands": {
+          "name": "commands",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Command[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Command"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Command[]"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
