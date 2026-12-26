@@ -329,8 +329,8 @@ catalogs:
       specifier: 7.1.0
       version: 7.1.0
     pixi.js:
-      specifier: 8.23.0
-      version: 8.23.0
+      specifier: 8.24.0
+      version: 8.24.0
   react:
     '@types/react':
       specifier: 19.3.4
@@ -593,7 +593,7 @@ importers:
         version: link:../../packages/ui
       '@pixi/react':
         specifier: catalog:pixi
-        version: 9.0.0(@types/react@19.3.4)(pixi.js@8.23.0)(react@19.3.1)
+        version: 9.0.0(@types/react@19.3.4)(pixi.js@8.24.0)(react@19.3.1)
       '@tanstack/react-router':
         specifier: catalog:tanstack
         version: 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -614,13 +614,13 @@ importers:
         version: 2.4.3(jotai@3.1.0(@types/react@19.3.4)(react@19.3.1))
       pixi-filters:
         specifier: catalog:pixi
-        version: 6.1.5(pixi.js@8.23.0)
+        version: 6.1.5(pixi.js@8.24.0)
       pixi-viewport:
         specifier: catalog:pixi
-        version: 7.1.0(pixi.js@8.23.0)
+        version: 7.1.0(pixi.js@8.24.0)
       pixi.js:
         specifier: catalog:pixi
-        version: 8.23.0
+        version: 8.24.0
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -5256,8 +5256,8 @@ packages:
     peerDependencies:
       pixi.js: '>=8'
 
-  pixi.js@8.23.0:
-    resolution: {integrity: sha512-RkWSwo+mAR0d7MKnJ20IjKkWGPdFh1C0adBRYYLa+SGdxTfbrr6RnQyZZRwjBaG/bDAIQqgBcTBbiNsN6iKFVQ==}
+  pixi.js@8.24.0:
+    resolution: {integrity: sha512-7RiwAqZAtePa9t52rQkeP/thD6uvfo+mN3/ysJAdTvfYmYhB9Oe7DtDrQ0CZrM03j4dVUC5UbI2VBtGFY1potw==}
 
   pkg-dir@4.2.0:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
@@ -7973,10 +7973,10 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.21.2':
     optional: true
 
-  '@pixi/react@9.0.0(@types/react@19.3.4)(pixi.js@8.23.0)(react@19.3.1)':
+  '@pixi/react@9.0.0(@types/react@19.3.4)(pixi.js@8.24.0)(react@19.3.1)':
     dependencies:
       its-fine: 2.0.0(@types/react@19.3.4)(react@19.3.1)
-      pixi.js: 8.23.0
+      pixi.js: 8.24.0
       react: 19.3.1
       react-reconciler: 0.31.0(react@19.3.1)
     transitivePeerDependencies:
@@ -10739,16 +10739,16 @@ snapshots:
 
   pirates@4.0.7: {}
 
-  pixi-filters@6.1.5(pixi.js@8.23.0):
+  pixi-filters@6.1.5(pixi.js@8.24.0):
     dependencies:
       '@types/gradient-parser': 0.1.5
-      pixi.js: 8.23.0
+      pixi.js: 8.24.0
 
-  pixi-viewport@7.1.0(pixi.js@8.23.0):
+  pixi-viewport@7.1.0(pixi.js@8.24.0):
     dependencies:
-      pixi.js: 8.23.0
+      pixi.js: 8.24.0
 
-  pixi.js@8.23.0:
+  pixi.js@8.24.0:
     dependencies:
       '@types/earcut': 3.0.0
       '@webgpu/types': 0.1.72
