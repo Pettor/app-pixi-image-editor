@@ -320,14 +320,14 @@ catalogs:
       version: 7.4.1
   pixi:
     '@pixi/react':
-      specifier: 9.0.0
-      version: 9.0.0
+      specifier: 9.0.1
+      version: 9.0.1
     pixi-filters:
       specifier: 6.1.5
       version: 6.1.5
     pixi-viewport:
-      specifier: 7.1.0
-      version: 7.1.0
+      specifier: 7.1.1
+      version: 7.1.1
     pixi.js:
       specifier: 8.24.0
       version: 8.24.0
@@ -593,7 +593,7 @@ importers:
         version: link:../../packages/ui
       '@pixi/react':
         specifier: catalog:pixi
-        version: 9.0.0(@types/react@19.3.4)(pixi.js@8.24.0)(react@19.3.1)
+        version: 9.0.1(@types/react@19.3.4)(pixi.js@8.24.0)(react@19.3.1)
       '@tanstack/react-router':
         specifier: catalog:tanstack
         version: 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -617,7 +617,7 @@ importers:
         version: 6.1.5(pixi.js@8.24.0)
       pixi-viewport:
         specifier: catalog:pixi
-        version: 7.1.0(pixi.js@8.24.0)
+        version: 7.1.1(pixi.js@8.24.0)
       pixi.js:
         specifier: catalog:pixi
         version: 8.24.0
@@ -2512,10 +2512,10 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@pixi/react@9.0.0':
-    resolution: {integrity: sha512-fNNhz3tWN3L728mJnyfX5i/kuc5jgNonfiLpmNVZI9oTye9zMEqxfPEB3ZD8+5vwlCXUpaVfwxj2qurbeB2AOg==}
+  '@pixi/react@9.0.1':
+    resolution: {integrity: sha512-GSIymjp4mR5rxPfjOSJmtGH15H3V04OqkTCkLzm48o18C8v5C7/RRA/oWSm1mbowtcn4TWA74ti+tdUloD/LCQ==}
     peerDependencies:
-      '@pixi/3d': ^0.1.0
+      '@pixi/3d': ^0.1.0 || ^0.2.0
       pixi.js: ^8.2.6
       react: 19.3.1
     peerDependenciesMeta:
@@ -5251,8 +5251,8 @@ packages:
     peerDependencies:
       pixi.js: '>=8.0.0-0'
 
-  pixi-viewport@7.1.0:
-    resolution: {integrity: sha512-6CYUDEGImcmbE+kr8+QEBZQdz21nhkWXcKWzWMStWnhx4dqw7aNQEQVcYQ/0LgQamNOjFw7+vXehhwu4mT2ohQ==}
+  pixi-viewport@7.1.1:
+    resolution: {integrity: sha512-1uSKXKSrYG0u8XKwXeknLNv7qVnYGQbRnSE/v8NHLL1ucvNMbEk3PhyR9FpxefivrVK1uKN4meidynYSAB29Hg==}
     peerDependencies:
       pixi.js: '>=8'
 
@@ -7973,7 +7973,7 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.21.2':
     optional: true
 
-  '@pixi/react@9.0.0(@types/react@19.3.4)(pixi.js@8.24.0)(react@19.3.1)':
+  '@pixi/react@9.0.1(@types/react@19.3.4)(pixi.js@8.24.0)(react@19.3.1)':
     dependencies:
       its-fine: 2.0.0(@types/react@19.3.4)(react@19.3.1)
       pixi.js: 8.24.0
@@ -10744,7 +10744,7 @@ snapshots:
       '@types/gradient-parser': 0.1.5
       pixi.js: 8.24.0
 
-  pixi-viewport@7.1.0(pixi.js@8.24.0):
+  pixi-viewport@7.1.1(pixi.js@8.24.0):
     dependencies:
       pixi.js: 8.24.0
 
