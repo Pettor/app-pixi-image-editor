@@ -1,0 +1,423 @@
+{
+  "components": {
+    "editor-toolbar-tools": {
+      "id": "editor-toolbar-tools",
+      "name": "Component",
+      "path": "../web/src/components/editor/toolbar/toolbar-tools/ToolbarTools.stories.tsx",
+      "import": "import { ToolbarTools as Component } from './ToolbarTools';\nimport { Provider } from 'jotai';\nimport { ToolbarToolsController } from './ToolbarToolsController';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "editor-toolbar-tools--default": {
+          "id": "editor-toolbar-tools--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    lock={false}\n    showFitScreen\n    onToggleFilterMenu={fn()}\n    onSwapLock={fn()}\n    onRotate={fn()}\n    onFlip={fn()}\n    onAdjustZoom={fn()}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "lock",
+              "text": "\n    lock={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showFitScreen",
+              "text": "\n    showFitScreen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onToggleFilterMenu",
+              "text": "\n    onToggleFilterMenu={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwapLock",
+              "text": "\n    onSwapLock={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRotate",
+              "text": "\n    onRotate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFlip",
+              "text": "\n    onFlip={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdjustZoom",
+              "text": "\n    onAdjustZoom={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lock",
+                "showFitScreen",
+                "onToggleFilterMenu",
+                "onSwapLock",
+                "onRotate",
+                "onFlip",
+                "onAdjustZoom"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-toolbar-tools--locked": {
+          "id": "editor-toolbar-tools--locked",
+          "name": "Locked",
+          "snippet": "const Locked = () => (\n  <Component\n    lock\n    showFitScreen\n    onToggleFilterMenu={fn()}\n    onSwapLock={fn()}\n    onRotate={fn()}\n    onFlip={fn()}\n    onAdjustZoom={fn()}\n  />\n);",
+          "template": [
+            "const Locked = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "lock",
+              "text": "\n    lock",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showFitScreen",
+              "text": "\n    showFitScreen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onToggleFilterMenu",
+              "text": "\n    onToggleFilterMenu={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwapLock",
+              "text": "\n    onSwapLock={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRotate",
+              "text": "\n    onRotate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFlip",
+              "text": "\n    onFlip={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdjustZoom",
+              "text": "\n    onAdjustZoom={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lock",
+                "showFitScreen",
+                "onToggleFilterMenu",
+                "onSwapLock",
+                "onRotate",
+                "onFlip",
+                "onAdjustZoom"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-toolbar-tools--with-fit-to-window": {
+          "id": "editor-toolbar-tools--with-fit-to-window",
+          "name": "With Fit To Window",
+          "snippet": "const WithFitToWindow = () => (\n  <Component\n    lock={false}\n    showFitScreen={false}\n    onToggleFilterMenu={fn()}\n    onSwapLock={fn()}\n    onRotate={fn()}\n    onFlip={fn()}\n    onAdjustZoom={fn()}\n  />\n);",
+          "template": [
+            "const WithFitToWindow = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "lock",
+              "text": "\n    lock={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showFitScreen",
+              "text": "\n    showFitScreen={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onToggleFilterMenu",
+              "text": "\n    onToggleFilterMenu={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwapLock",
+              "text": "\n    onSwapLock={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRotate",
+              "text": "\n    onRotate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFlip",
+              "text": "\n    onFlip={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdjustZoom",
+              "text": "\n    onAdjustZoom={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lock",
+                "showFitScreen",
+                "onToggleFilterMenu",
+                "onSwapLock",
+                "onRotate",
+                "onFlip",
+                "onAdjustZoom"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-toolbar-tools--with-all-interactions": {
+          "id": "editor-toolbar-tools--with-all-interactions",
+          "name": "With All Interactions",
+          "snippet": "const WithAllInteractions = () => (\n  <Component\n    lock={false}\n    showFitScreen\n    onToggleFilterMenu={fn()}\n    onSwapLock={fn()}\n    onRotate={fn()}\n    onFlip={fn()}\n    onAdjustZoom={fn()}\n  />\n);",
+          "template": [
+            "const WithAllInteractions = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "lock",
+              "text": "\n    lock={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showFitScreen",
+              "text": "\n    showFitScreen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onToggleFilterMenu",
+              "text": "\n    onToggleFilterMenu={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwapLock",
+              "text": "\n    onSwapLock={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRotate",
+              "text": "\n    onRotate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFlip",
+              "text": "\n    onFlip={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdjustZoom",
+              "text": "\n    onAdjustZoom={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lock",
+                "showFitScreen",
+                "onToggleFilterMenu",
+                "onSwapLock",
+                "onRotate",
+                "onFlip",
+                "onAdjustZoom"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-toolbar-tools--with-locked-interactions": {
+          "id": "editor-toolbar-tools--with-locked-interactions",
+          "name": "With Locked Interactions",
+          "snippet": "const WithLockedInteractions = () => (\n  <Component\n    lock\n    showFitScreen\n    onToggleFilterMenu={fn()}\n    onSwapLock={fn()}\n    onRotate={fn()}\n    onFlip={fn()}\n    onAdjustZoom={fn()}\n  />\n);",
+          "template": [
+            "const WithLockedInteractions = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "lock",
+              "text": "\n    lock",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showFitScreen",
+              "text": "\n    showFitScreen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onToggleFilterMenu",
+              "text": "\n    onToggleFilterMenu={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwapLock",
+              "text": "\n    onSwapLock={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRotate",
+              "text": "\n    onRotate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFlip",
+              "text": "\n    onFlip={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdjustZoom",
+              "text": "\n    onAdjustZoom={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lock",
+                "showFitScreen",
+                "onToggleFilterMenu",
+                "onSwapLock",
+                "onRotate",
+                "onFlip",
+                "onAdjustZoom"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-toolbar-tools--with-fit-to-window-interaction": {
+          "id": "editor-toolbar-tools--with-fit-to-window-interaction",
+          "name": "With Fit To Window Interaction",
+          "snippet": "const WithFitToWindowInteraction = () => (\n  <Component\n    lock={false}\n    showFitScreen={false}\n    onToggleFilterMenu={fn()}\n    onSwapLock={fn()}\n    onRotate={fn()}\n    onFlip={fn()}\n    onAdjustZoom={fn()}\n  />\n);",
+          "template": [
+            "const WithFitToWindowInteraction = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "lock",
+              "text": "\n    lock={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showFitScreen",
+              "text": "\n    showFitScreen={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onToggleFilterMenu",
+              "text": "\n    onToggleFilterMenu={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSwapLock",
+              "text": "\n    onSwapLock={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRotate",
+              "text": "\n    onRotate={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFlip",
+              "text": "\n    onFlip={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdjustZoom",
+              "text": "\n    onAdjustZoom={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "lock",
+                "showFitScreen",
+                "onToggleFilterMenu",
+                "onSwapLock",
+                "onRotate",
+                "onFlip",
+                "onAdjustZoom"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-toolbar-tools--controller-default": {
+          "id": "editor-toolbar-tools--controller-default",
+          "name": "Controller Default",
+          "snippet": "const ControllerDefault = () => <ToolbarToolsControllerWrapper />;",
+          "template": [
+            "const ControllerDefault = () => <ToolbarToolsControllerWrapper />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

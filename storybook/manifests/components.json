@@ -1,0 +1,349 @@
+{
+  "v": 1,
+  "components": {
+    "actions-about-modal": {
+      "id": "actions-about-modal",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-about-modal.json#/components/actions-about-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-about-modal.json#/components/actions-about-modal"
+      }
+    },
+    "actions-command-palette": {
+      "id": "actions-command-palette",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-command-palette.json#/components/actions-command-palette"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-command-palette.json#/components/actions-command-palette"
+      }
+    },
+    "actions-command-palette-command-shortcut": {
+      "id": "actions-command-palette-command-shortcut",
+      "name": "CommandShortcutHarness",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-command-palette-command-shortcut.json#/components/actions-command-palette-command-shortcut"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-command-palette-command-shortcut.json#/components/actions-command-palette-command-shortcut"
+      }
+    },
+    "actions-command-palette-use-command-palette": {
+      "id": "actions-command-palette-use-command-palette",
+      "name": "Wrapper",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-command-palette-use-command-palette.json#/components/actions-command-palette-use-command-palette"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-command-palette-use-command-palette.json#/components/actions-command-palette-use-command-palette"
+      }
+    },
+    "actions-command-palette-use-command-palette-shortcut": {
+      "id": "actions-command-palette-use-command-palette-shortcut",
+      "name": "Wrapper",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-command-palette-use-command-palette-shortcut.json#/components/actions-command-palette-use-command-palette-shortcut"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-command-palette-use-command-palette-shortcut.json#/components/actions-command-palette-use-command-palette-shortcut"
+      }
+    },
+    "actions-command-palette-use-command-shortcuts": {
+      "id": "actions-command-palette-use-command-shortcuts",
+      "name": "UseCommandShortcutsHarness",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-command-palette-use-command-shortcuts.json#/components/actions-command-palette-use-command-shortcuts"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-command-palette-use-command-shortcuts.json#/components/actions-command-palette-use-command-shortcuts"
+      }
+    },
+    "actions-theme-switch": {
+      "id": "actions-theme-switch",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-theme-switch.json#/components/actions-theme-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-theme-switch.json#/components/actions-theme-switch"
+      }
+    },
+    "editor-app-drawer": {
+      "id": "editor-app-drawer",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/editor-app-drawer.json#/components/editor-app-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editor-app-drawer.json#/components/editor-app-drawer"
+      }
+    },
+    "editor-filter-drawer": {
+      "id": "editor-filter-drawer",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/editor-filter-drawer.json#/components/editor-filter-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editor-filter-drawer.json#/components/editor-filter-drawer"
+      }
+    },
+    "editor-filter-drawer-filter-slider": {
+      "id": "editor-filter-drawer-filter-slider",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/editor-filter-drawer-filter-slider.json#/components/editor-filter-drawer-filter-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editor-filter-drawer-filter-slider.json#/components/editor-filter-drawer-filter-slider"
+      }
+    },
+    "editor-toolbar-menu": {
+      "id": "editor-toolbar-menu",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/editor-toolbar-menu.json#/components/editor-toolbar-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editor-toolbar-menu.json#/components/editor-toolbar-menu"
+      }
+    },
+    "editor-toolbar-tools": {
+      "id": "editor-toolbar-tools",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/editor-toolbar-tools.json#/components/editor-toolbar-tools"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editor-toolbar-tools.json#/components/editor-toolbar-tools"
+      }
+    },
+    "editor-toolbar-zoom": {
+      "id": "editor-toolbar-zoom",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/editor-toolbar-zoom.json#/components/editor-toolbar-zoom"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editor-toolbar-zoom.json#/components/editor-toolbar-zoom"
+      }
+    },
+    "feedback-pwa-offline-dialog": {
+      "id": "feedback-pwa-offline-dialog",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-pwa-offline-dialog.json#/components/feedback-pwa-offline-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-pwa-offline-dialog.json#/components/feedback-pwa-offline-dialog"
+      }
+    },
+    "feedback-pwa-update-dialog": {
+      "id": "feedback-pwa-update-dialog",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-pwa-update-dialog.json#/components/feedback-pwa-update-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-pwa-update-dialog.json#/components/feedback-pwa-update-dialog"
+      }
+    },
+    "icons-filters-filter-icons": {
+      "id": "icons-filters-filter-icons",
+      "name": "BlurIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-filters-filter-icons.json#/components/icons-filters-filter-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-filters-filter-icons.json#/components/icons-filters-filter-icons"
+      }
+    },
+    "icons-social-github": {
+      "id": "icons-social-github",
+      "name": "GithubIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-social-github.json#/components/icons-social-github"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-social-github.json#/components/icons-social-github"
+      }
+    },
+    "icons-tools-tool-icons": {
+      "id": "icons-tools-tool-icons",
+      "name": "FitViewIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-tools-tool-icons.json#/components/icons-tools-tool-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-tools-tool-icons.json#/components/icons-tools-tool-icons"
+      }
+    },
+    "input-dropzone": {
+      "id": "input-dropzone",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-dropzone.json#/components/input-dropzone"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-dropzone.json#/components/input-dropzone"
+      }
+    },
+    "design-system-colors": {
+      "id": "design-system-colors",
+      "name": "Colors",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-colors.json#/components/design-system-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-colors.json#/components/design-system-colors"
+      }
+    },
+    "design-system-typography": {
+      "id": "design-system-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-typography.json#/components/design-system-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-typography.json#/components/design-system-typography"
+      }
+    },
+    "views-editor": {
+      "id": "views-editor",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-editor.json#/components/views-editor"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-editor.json#/components/views-editor"
+      }
+    },
+    "views-error": {
+      "id": "views-error",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-error.json#/components/views-error"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-error.json#/components/views-error"
+      }
+    },
+    "views-home": {
+      "id": "views-home",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-home.json#/components/views-home"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-home.json#/components/views-home"
+      }
+    },
+    "views-loading": {
+      "id": "views-loading",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-loading.json#/components/views-loading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-loading.json#/components/views-loading"
+      }
+    },
+    "views-notfound": {
+      "id": "views-notfound",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-notfound.json#/components/views-notfound"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-notfound.json#/components/views-notfound"
+      }
+    },
+    "shared-branding-logo": {
+      "id": "shared-branding-logo",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-branding-logo.json#/components/shared-branding-logo"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-branding-logo.json#/components/shared-branding-logo"
+      }
+    },
+    "shared-branding-logo-full": {
+      "id": "shared-branding-logo-full",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-branding-logo-full.json#/components/shared-branding-logo-full"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-branding-logo-full.json#/components/shared-branding-logo-full"
+      }
+    },
+    "shared-icons-social": {
+      "id": "shared-icons-social",
+      "name": "Social",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-icons-social.json#/components/shared-icons-social"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-icons-social.json#/components/shared-icons-social"
+      }
+    },
+    "shared-layout-background-blue-fade": {
+      "id": "shared-layout-background-blue-fade",
+      "name": "BlueFadeBackground",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-background-blue-fade.json#/components/shared-layout-background-blue-fade"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-background-blue-fade.json#/components/shared-layout-background-blue-fade"
+      }
+    },
+    "shared-layout-basic": {
+      "id": "shared-layout-basic",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-basic.json#/components/shared-layout-basic"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-basic.json#/components/shared-layout-basic"
+      }
+    },
+    "shared-layout-fullscreen": {
+      "id": "shared-layout-fullscreen",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-fullscreen.json#/components/shared-layout-fullscreen"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-fullscreen.json#/components/shared-layout-fullscreen"
+      }
+    },
+    "shared-layout-navbar": {
+      "id": "shared-layout-navbar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-navbar.json#/components/shared-layout-navbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-navbar.json#/components/shared-layout-navbar"
+      }
+    },
+    "shared-navigation-navbar": {
+      "id": "shared-navigation-navbar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-navigation-navbar.json#/components/shared-navigation-navbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-navigation-navbar.json#/components/shared-navigation-navbar"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

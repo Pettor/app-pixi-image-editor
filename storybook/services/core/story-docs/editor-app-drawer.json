@@ -1,0 +1,180 @@
+{
+  "components": {
+    "editor-app-drawer": {
+      "id": "editor-app-drawer",
+      "name": "Component",
+      "path": "../web/src/components/editor/drawer/app-drawer/AppDrawer.stories.tsx",
+      "import": "import { AppDrawerController } from './AppDrawerController';\nimport { AppDrawer as Component } from './AppDrawer';\nimport { HydrateAtoms } from '~/core/utils/HydrateAtoms';\nimport { Provider } from 'jotai';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "editor-app-drawer--open": {
+          "id": "editor-app-drawer--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <Component\n    open\n    themeSwitchProps={{ mode: \"light\" as const, onSwitch: fn() }}\n    onClose={fn()}\n    onNewImage={fn()}\n    onSaveImage={fn()}\n  />\n);",
+          "template": [
+            "const Open = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "themeSwitchProps",
+              "text": "\n    themeSwitchProps={{ mode: \"light\" as const, onSwitch: fn() }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNewImage",
+              "text": "\n    onNewImage={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSaveImage",
+              "text": "\n    onSaveImage={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "themeSwitchProps",
+                "onClose",
+                "onNewImage",
+                "onSaveImage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-app-drawer--closed": {
+          "id": "editor-app-drawer--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => (\n  <Component\n    open={false}\n    themeSwitchProps={{ mode: \"light\" as const, onSwitch: fn() }}\n    onClose={fn()}\n    onNewImage={fn()}\n    onSaveImage={fn()}\n  />\n);",
+          "template": [
+            "const Closed = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "themeSwitchProps",
+              "text": "\n    themeSwitchProps={{ mode: \"light\" as const, onSwitch: fn() }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNewImage",
+              "text": "\n    onNewImage={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSaveImage",
+              "text": "\n    onSaveImage={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "themeSwitchProps",
+                "onClose",
+                "onNewImage",
+                "onSaveImage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-app-drawer--with-interactions": {
+          "id": "editor-app-drawer--with-interactions",
+          "name": "With Interactions",
+          "snippet": "const WithInteractions = () => (\n  <Component\n    open\n    themeSwitchProps={{ mode: \"light\" as const, onSwitch: fn() }}\n    onClose={fn()}\n    onNewImage={fn()}\n    onSaveImage={fn()}\n  />\n);",
+          "template": [
+            "const WithInteractions = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "themeSwitchProps",
+              "text": "\n    themeSwitchProps={{ mode: \"light\" as const, onSwitch: fn() }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNewImage",
+              "text": "\n    onNewImage={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSaveImage",
+              "text": "\n    onSaveImage={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "themeSwitchProps",
+                "onClose",
+                "onNewImage",
+                "onSaveImage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-app-drawer--controller-open": {
+          "id": "editor-app-drawer--controller-open",
+          "name": "Controller Open",
+          "snippet": "const ControllerOpen = () => <AppDrawerControllerOpen />;",
+          "template": [
+            "const ControllerOpen = () => <AppDrawerControllerOpen />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,98 @@
+{
+  "components": {
+    "actions-theme-switch": {
+      "id": "actions-theme-switch",
+      "path": "../web/src/components/actions/theme-switch/ThemeSwitch.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ThemeSwitch",
+        "exportName": "ThemeSwitch",
+        "filePath": "../web/src/components/actions/theme-switch/ThemeSwitch.tsx",
+        "props": {
+          "mode": {
+            "name": "mode",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ThemeSwitchProps",
+              "fileName": "../web/src/components/actions/theme-switch/ThemeSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ThemeSwitchProps",
+                "fileName": "../web/src/components/actions/theme-switch/ThemeSwitch.tsx"
+              }
+            ]
+          },
+          "onSwitch": {
+            "name": "onSwitch",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ThemeSwitchProps",
+              "fileName": "../web/src/components/actions/theme-switch/ThemeSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ThemeSwitchProps",
+                "fileName": "../web/src/components/actions/theme-switch/ThemeSwitch.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            }
+          }
+        },
+        "onSwitch": {
+          "name": "onSwitch",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

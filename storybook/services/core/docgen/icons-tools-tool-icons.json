@@ -1,0 +1,17 @@
+{
+  "components": {
+    "icons-tools-tool-icons": {
+      "id": "icons-tools-tool-icons",
+      "path": "../web/src/components/icons/tools/ToolIcons.stories.tsx",
+      "name": "FitViewIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FitViewIcon",
+        "exportName": "FitViewIcon",
+        "filePath": "../web/src/components/icons/tools/FitViewIcon.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

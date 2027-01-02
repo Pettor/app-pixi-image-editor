@@ -1,0 +1,52 @@
+{
+  "components": {
+    "input-dropzone": {
+      "id": "input-dropzone",
+      "path": "../web/src/components/input/dropzone/Dropzone.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Dropzone",
+        "exportName": "Dropzone",
+        "filePath": "../web/src/components/input/dropzone/Dropzone.tsx",
+        "props": {
+          "onDrop": {
+            "name": "onDrop",
+            "required": true,
+            "type": {
+              "name": "(acceptedFiles: File[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneProps",
+              "fileName": "../web/src/components/input/dropzone/Dropzone.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneProps",
+                "fileName": "../web/src/components/input/dropzone/Dropzone.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onDrop": {
+          "name": "onDrop",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(acceptedFiles: File[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(acceptedFiles: File[]) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

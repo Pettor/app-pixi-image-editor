@@ -1,0 +1,17 @@
+{
+  "components": {
+    "icons-social-github": {
+      "id": "icons-social-github",
+      "path": "../web/src/components/icons/social/SocialIcons.stories.tsx",
+      "name": "GithubIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GithubIcon",
+        "exportName": "GithubIcon",
+        "filePath": "../web/src/components/icons/social/GithubIcon.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

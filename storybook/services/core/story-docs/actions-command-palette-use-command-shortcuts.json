@@ -1,0 +1,113 @@
+{
+  "components": {
+    "actions-command-palette-use-command-shortcuts": {
+      "id": "actions-command-palette-use-command-shortcuts",
+      "name": "UseCommandShortcutsHarness",
+      "path": "../web/src/components/actions/command-palette/UseCommandShortcuts.stories.tsx",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "actions-command-palette-use-command-shortcuts--default": {
+          "id": "actions-command-palette-use-command-shortcuts--default",
+          "name": "Default",
+          "snippet": "const Default = () => <UseCommandShortcutsHarness onCommand={fn()} />;",
+          "template": [
+            "const Default = () => <UseCommandShortcutsHarness",
+            {
+              "kind": "attr",
+              "arg": "onCommand",
+              "text": " onCommand={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onCommand"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-use-command-shortcuts--mod-shortcut-fires": {
+          "id": "actions-command-palette-use-command-shortcuts--mod-shortcut-fires",
+          "name": "Mod Shortcut Fires",
+          "snippet": "const ModShortcutFires = () => <UseCommandShortcutsHarness onCommand={fn()} />;",
+          "template": [
+            "const ModShortcutFires = () => <UseCommandShortcutsHarness",
+            {
+              "kind": "attr",
+              "arg": "onCommand",
+              "text": " onCommand={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onCommand"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-use-command-shortcuts--bare-shortcut-blocked-in-input": {
+          "id": "actions-command-palette-use-command-shortcuts--bare-shortcut-blocked-in-input",
+          "name": "Bare Shortcut Blocked In Input",
+          "snippet": "const BareShortcutBlockedInInput = () => (\n  <UseCommandShortcutsHarness onCommand={fn()} />\n);",
+          "template": [
+            "const BareShortcutBlockedInInput = () => (\n  <UseCommandShortcutsHarness",
+            {
+              "kind": "attr",
+              "arg": "onCommand",
+              "text": " onCommand={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onCommand"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-command-palette-use-command-shortcuts--bare-shortcut-fires-outside-input": {
+          "id": "actions-command-palette-use-command-shortcuts--bare-shortcut-fires-outside-input",
+          "name": "Bare Shortcut Fires Outside Input",
+          "snippet": "const BareShortcutFiresOutsideInput = () => (\n  <UseCommandShortcutsHarness onCommand={fn()} />\n);",
+          "template": [
+            "const BareShortcutFiresOutsideInput = () => (\n  <UseCommandShortcutsHarness",
+            {
+              "kind": "attr",
+              "arg": "onCommand",
+              "text": " onCommand={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onCommand"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

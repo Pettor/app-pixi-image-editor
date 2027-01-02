@@ -1,0 +1,373 @@
+{
+  "components": {
+    "editor-filter-drawer": {
+      "id": "editor-filter-drawer",
+      "path": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FilterDrawer",
+        "exportName": "FilterDrawer",
+        "filePath": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "blur": {
+            "name": "blur",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "brightness": {
+            "name": "brightness",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "contrast": {
+            "name": "contrast",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "saturation": {
+            "name": "saturation",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "pixelate": {
+            "name": "pixelate",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "red": {
+            "name": "red",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "green": {
+            "name": "green",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "blue": {
+            "name": "blue",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "onFilterChange": {
+            "name": "onFilterChange",
+            "required": true,
+            "type": {
+              "name": "(filter: Partial<StagedFilter>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FilterDrawerProps",
+              "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FilterDrawerProps",
+                "fileName": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "blur": {
+          "name": "blur",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "brightness": {
+          "name": "brightness",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "contrast": {
+          "name": "contrast",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "saturation": {
+          "name": "saturation",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "pixelate": {
+          "name": "pixelate",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "red": {
+          "name": "red",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "green": {
+          "name": "green",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "blue": {
+          "name": "blue",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onFilterChange": {
+          "name": "onFilterChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(filter: Partial<StagedFilter>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(filter: Partial<StagedFilter>) => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

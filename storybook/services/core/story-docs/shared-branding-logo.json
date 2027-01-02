@@ -1,0 +1,88 @@
+{
+  "components": {
+    "shared-branding-logo": {
+      "id": "shared-branding-logo",
+      "name": "Component",
+      "path": "../../packages/ui/src/Branding/Logo/Logo.stories.tsx",
+      "import": "import { Logo as Component } from '@package/ui';",
+      "stories": {
+        "shared-branding-logo--small": {
+          "id": "shared-branding-logo--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Component size=\"small\" />;",
+          "template": [
+            "const Small = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-branding-logo--medium": {
+          "id": "shared-branding-logo--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <Component size=\"medium\" />;",
+          "template": [
+            "const Medium = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"medium\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-branding-logo--large": {
+          "id": "shared-branding-logo--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Component size=\"large\" />;",
+          "template": [
+            "const Large = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

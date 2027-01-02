@@ -1,0 +1,17 @@
+{
+  "components": {
+    "shared-layout-background-blue-fade": {
+      "id": "shared-layout-background-blue-fade",
+      "path": "../../packages/ui/src/Layout/Background/Background.stories.tsx",
+      "name": "BlueFadeBackground",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BlueFadeBackground",
+        "exportName": "BlueFadeBackground",
+        "filePath": "../../packages/ui/src/Layout/Background/BlueFadeBackground.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "components": {
+    "actions-about-modal": {
+      "id": "actions-about-modal",
+      "path": "../web/src/components/actions/about-modal/AboutModal.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AboutModal",
+        "exportName": "AboutModal",
+        "filePath": "../web/src/components/actions/about-modal/AboutModal.tsx",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AboutModalProps",
+              "fileName": "../web/src/components/actions/about-modal/AboutModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AboutModalProps",
+                "fileName": "../web/src/components/actions/about-modal/AboutModal.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AboutModalProps",
+              "fileName": "../web/src/components/actions/about-modal/AboutModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AboutModalProps",
+                "fileName": "../web/src/components/actions/about-modal/AboutModal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "components": {
+    "actions-command-palette-command-shortcut": {
+      "id": "actions-command-palette-command-shortcut",
+      "name": "CommandShortcutHarness",
+      "path": "../web/src/components/actions/command-palette/CommandShortcut.stories.tsx",
+      "stories": {
+        "actions-command-palette-command-shortcut--is-mac-returns-bool": {
+          "id": "actions-command-palette-command-shortcut--is-mac-returns-bool",
+          "name": "Is Mac Returns Bool",
+          "snippet": "const IsMacReturnsBool = () => <CommandShortcutHarness />;",
+          "template": [
+            "const IsMacReturnsBool = () => <CommandShortcutHarness",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-command-shortcut--matches-mod-key": {
+          "id": "actions-command-palette-command-shortcut--matches-mod-key",
+          "name": "Matches Mod Key",
+          "snippet": "const MatchesModKey = () => <CommandShortcutHarness />;",
+          "template": [
+            "const MatchesModKey = () => <CommandShortcutHarness",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-command-shortcut--matches-shift-key": {
+          "id": "actions-command-palette-command-shortcut--matches-shift-key",
+          "name": "Matches Shift Key",
+          "snippet": "const MatchesShiftKey = () => <CommandShortcutHarness />;",
+          "template": [
+            "const MatchesShiftKey = () => <CommandShortcutHarness",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-command-shortcut--matches-alt-key": {
+          "id": "actions-command-palette-command-shortcut--matches-alt-key",
+          "name": "Matches Alt Key",
+          "snippet": "const MatchesAltKey = () => <CommandShortcutHarness />;",
+          "template": [
+            "const MatchesAltKey = () => <CommandShortcutHarness",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "actions-command-palette-command-shortcut--key-case-insensitive": {
+          "id": "actions-command-palette-command-shortcut--key-case-insensitive",
+          "name": "Key Case Insensitive",
+          "snippet": "const KeyCaseInsensitive = () => <CommandShortcutHarness />;",
+          "template": [
+            "const KeyCaseInsensitive = () => <CommandShortcutHarness",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

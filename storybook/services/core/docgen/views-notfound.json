@@ -1,0 +1,52 @@
+{
+  "components": {
+    "views-notfound": {
+      "id": "views-notfound",
+      "path": "../web/src/views/not-found/NotFoundView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NotFoundView",
+        "exportName": "NotFoundView",
+        "filePath": "../web/src/views/not-found/NotFoundView.tsx",
+        "props": {
+          "onBack": {
+            "name": "onBack",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotFoundViewProps",
+              "fileName": "../web/src/views/not-found/NotFoundView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotFoundViewProps",
+                "fileName": "../web/src/views/not-found/NotFoundView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onBack": {
+          "name": "onBack",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

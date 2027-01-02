@@ -1,0 +1,84 @@
+{
+  "components": {
+    "feedback-pwa-offline-dialog": {
+      "id": "feedback-pwa-offline-dialog",
+      "path": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PwaOfflineDialog",
+        "exportName": "PwaOfflineDialog",
+        "filePath": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PwaOfflineDialogProps",
+              "fileName": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PwaOfflineDialogProps",
+                "fileName": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PwaOfflineDialogProps",
+              "fileName": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PwaOfflineDialogProps",
+                "fileName": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

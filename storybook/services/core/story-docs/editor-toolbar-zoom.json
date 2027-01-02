@@ -1,0 +1,159 @@
+{
+  "components": {
+    "editor-toolbar-zoom": {
+      "id": "editor-toolbar-zoom",
+      "name": "Component",
+      "path": "../web/src/components/editor/toolbar/toolbar-zoom/ToolbarZoom.stories.tsx",
+      "import": "import { ToolbarZoom as Component } from './ToolbarZoom';\nimport { Provider } from 'jotai';\nimport { ToolbarZoomController } from './ToolbarZoomController';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "editor-toolbar-zoom--default": {
+          "id": "editor-toolbar-zoom--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component zoom={100} onZoomIn={fn()} onZoomOut={fn()} onResetZoom={fn()} />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "zoom",
+              "text": " zoom={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onZoomIn",
+              "text": " onZoomIn={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onZoomOut",
+              "text": " onZoomOut={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResetZoom",
+              "text": " onResetZoom={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "zoom",
+                "onZoomIn",
+                "onZoomOut",
+                "onResetZoom"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "editor-toolbar-zoom--zoomed-in": {
+          "id": "editor-toolbar-zoom--zoomed-in",
+          "name": "Zoomed In",
+          "snippet": "const ZoomedIn = () => (\n  <Component zoom={200} onZoomIn={fn()} onZoomOut={fn()} onResetZoom={fn()} />\n);",
+          "template": [
+            "const ZoomedIn = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "zoom",
+              "text": " zoom={200}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onZoomIn",
+              "text": " onZoomIn={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onZoomOut",
+              "text": " onZoomOut={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResetZoom",
+              "text": " onResetZoom={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "zoom",
+                "onZoomIn",
+                "onZoomOut",
+                "onResetZoom"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "editor-toolbar-zoom--with-interactions": {
+          "id": "editor-toolbar-zoom--with-interactions",
+          "name": "With Interactions",
+          "snippet": "const WithInteractions = () => (\n  <Component zoom={100} onZoomIn={fn()} onZoomOut={fn()} onResetZoom={fn()} />\n);",
+          "template": [
+            "const WithInteractions = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "zoom",
+              "text": " zoom={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onZoomIn",
+              "text": " onZoomIn={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onZoomOut",
+              "text": " onZoomOut={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResetZoom",
+              "text": " onResetZoom={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "zoom",
+                "onZoomIn",
+                "onZoomOut",
+                "onResetZoom"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "editor-toolbar-zoom--controller-default": {
+          "id": "editor-toolbar-zoom--controller-default",
+          "name": "Controller Default",
+          "snippet": "const ControllerDefault = () => <ToolbarZoomControllerWrapper />;",
+          "template": [
+            "const ControllerDefault = () => <ToolbarZoomControllerWrapper />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

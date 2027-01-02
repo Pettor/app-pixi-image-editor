@@ -1,0 +1,63 @@
+{
+  "components": {
+    "views-notfound": {
+      "id": "views-notfound",
+      "name": "Component",
+      "path": "../web/src/views/not-found/NotFoundView.stories.tsx",
+      "import": "import { NotFoundView as Component } from './NotFoundView';",
+      "stories": {
+        "views-notfound--fullscreen": {
+          "id": "views-notfound--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => <Component onBack={() => {}} />;",
+          "template": [
+            "const Fullscreen = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": " onBack={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onBack"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "views-notfound--phone": {
+          "id": "views-notfound--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component onBack={() => {}} />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": " onBack={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onBack"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

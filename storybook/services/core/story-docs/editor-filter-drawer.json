@@ -1,0 +1,496 @@
+{
+  "components": {
+    "editor-filter-drawer": {
+      "id": "editor-filter-drawer",
+      "name": "Component",
+      "path": "../web/src/components/editor/drawer/filter-drawer/FilterDrawer.stories.tsx",
+      "import": "import { FilterDrawer as Component } from './FilterDrawer';\nimport { FilterDrawerController } from './FilterDrawerController';\nimport { HydrateAtoms } from '~/core/utils/HydrateAtoms';\nimport { Provider } from 'jotai';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "editor-filter-drawer--open": {
+          "id": "editor-filter-drawer--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <Component\n    open\n    blur={0}\n    brightness={1}\n    contrast={1}\n    saturation={1}\n    pixelate={0}\n    red={1}\n    green={1}\n    blue={1}\n    onFilterChange={fn()}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const Open = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blur",
+              "text": "\n    blur={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "brightness",
+              "text": "\n    brightness={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "contrast",
+              "text": "\n    contrast={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "saturation",
+              "text": "\n    saturation={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pixelate",
+              "text": "\n    pixelate={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "red",
+              "text": "\n    red={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "green",
+              "text": "\n    green={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blue",
+              "text": "\n    blue={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFilterChange",
+              "text": "\n    onFilterChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "blur",
+                "brightness",
+                "contrast",
+                "saturation",
+                "pixelate",
+                "red",
+                "green",
+                "blue",
+                "onFilterChange",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer--closed": {
+          "id": "editor-filter-drawer--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => (\n  <Component\n    open={false}\n    blur={0}\n    brightness={1}\n    contrast={1}\n    saturation={1}\n    pixelate={0}\n    red={1}\n    green={1}\n    blue={1}\n    onFilterChange={fn()}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const Closed = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blur",
+              "text": "\n    blur={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "brightness",
+              "text": "\n    brightness={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "contrast",
+              "text": "\n    contrast={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "saturation",
+              "text": "\n    saturation={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pixelate",
+              "text": "\n    pixelate={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "red",
+              "text": "\n    red={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "green",
+              "text": "\n    green={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blue",
+              "text": "\n    blue={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFilterChange",
+              "text": "\n    onFilterChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "blur",
+                "brightness",
+                "contrast",
+                "saturation",
+                "pixelate",
+                "red",
+                "green",
+                "blue",
+                "onFilterChange",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer--with-interactions": {
+          "id": "editor-filter-drawer--with-interactions",
+          "name": "With Interactions",
+          "snippet": "const WithInteractions = () => (\n  <Component\n    open\n    blur={0}\n    brightness={1}\n    contrast={1}\n    saturation={1}\n    pixelate={0}\n    red={1}\n    green={1}\n    blue={1}\n    onFilterChange={fn()}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const WithInteractions = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blur",
+              "text": "\n    blur={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "brightness",
+              "text": "\n    brightness={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "contrast",
+              "text": "\n    contrast={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "saturation",
+              "text": "\n    saturation={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pixelate",
+              "text": "\n    pixelate={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "red",
+              "text": "\n    red={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "green",
+              "text": "\n    green={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blue",
+              "text": "\n    blue={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFilterChange",
+              "text": "\n    onFilterChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "blur",
+                "brightness",
+                "contrast",
+                "saturation",
+                "pixelate",
+                "red",
+                "green",
+                "blue",
+                "onFilterChange",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer--with-rgb-reset": {
+          "id": "editor-filter-drawer--with-rgb-reset",
+          "name": "With Rgb Reset",
+          "snippet": "const WithRgbReset = () => (\n  <Component\n    open\n    blur={0}\n    brightness={1}\n    contrast={1}\n    saturation={1}\n    pixelate={0}\n    red={1}\n    green={1}\n    blue={1}\n    onFilterChange={fn()}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const WithRgbReset = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blur",
+              "text": "\n    blur={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "brightness",
+              "text": "\n    brightness={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "contrast",
+              "text": "\n    contrast={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "saturation",
+              "text": "\n    saturation={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pixelate",
+              "text": "\n    pixelate={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "red",
+              "text": "\n    red={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "green",
+              "text": "\n    green={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blue",
+              "text": "\n    blue={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFilterChange",
+              "text": "\n    onFilterChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "blur",
+                "brightness",
+                "contrast",
+                "saturation",
+                "pixelate",
+                "red",
+                "green",
+                "blue",
+                "onFilterChange",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer--with-all-filter-slider-resets": {
+          "id": "editor-filter-drawer--with-all-filter-slider-resets",
+          "name": "With All Filter Slider Resets",
+          "snippet": "const WithAllFilterSliderResets = () => (\n  <Component\n    open\n    blur={0}\n    brightness={1}\n    contrast={1}\n    saturation={1}\n    pixelate={0}\n    red={1}\n    green={1}\n    blue={1}\n    onFilterChange={fn()}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const WithAllFilterSliderResets = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blur",
+              "text": "\n    blur={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "brightness",
+              "text": "\n    brightness={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "contrast",
+              "text": "\n    contrast={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "saturation",
+              "text": "\n    saturation={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pixelate",
+              "text": "\n    pixelate={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "red",
+              "text": "\n    red={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "green",
+              "text": "\n    green={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blue",
+              "text": "\n    blue={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFilterChange",
+              "text": "\n    onFilterChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "blur",
+                "brightness",
+                "contrast",
+                "saturation",
+                "pixelate",
+                "red",
+                "green",
+                "blue",
+                "onFilterChange",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editor-filter-drawer--controller-open": {
+          "id": "editor-filter-drawer--controller-open",
+          "name": "Controller Open",
+          "snippet": "const ControllerOpen = () => <FilterDrawerControllerOpen />;",
+          "template": [
+            "const ControllerOpen = () => <FilterDrawerControllerOpen />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

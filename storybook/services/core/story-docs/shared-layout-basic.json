@@ -1,0 +1,39 @@
+{
+  "components": {
+    "shared-layout-basic": {
+      "id": "shared-layout-basic",
+      "name": "Component",
+      "path": "../../packages/ui/src/Layout/BasicLayout/BasicLayout.stories.tsx",
+      "import": "import { BasicLayout as Component, StorybookTableContentComponent } from '@package/ui';",
+      "stories": {
+        "shared-layout-basic--basic-layout": {
+          "id": "shared-layout-basic--basic-layout",
+          "name": "Basic Layout",
+          "snippet": "const BasicLayout = () => (\n  <Component>\n    <StorybookTableContentComponent />\n  </Component>\n);",
+          "template": [
+            "const BasicLayout = () => (\n  <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <StorybookTableContentComponent />",
+              "space": "\n    "
+            },
+            "\n  </Component>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

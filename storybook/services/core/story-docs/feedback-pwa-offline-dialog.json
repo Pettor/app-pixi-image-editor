@@ -1,0 +1,77 @@
+{
+  "components": {
+    "feedback-pwa-offline-dialog": {
+      "id": "feedback-pwa-offline-dialog",
+      "name": "Component",
+      "path": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.stories.tsx",
+      "import": "import { PwaOfflineDialog as Component } from './PwaOfflineDialog';",
+      "stories": {
+        "feedback-pwa-offline-dialog--open": {
+          "id": "feedback-pwa-offline-dialog--open",
+          "name": "Open",
+          "snippet": "const Open = () => <Component open onClose={() => {}} />;",
+          "template": [
+            "const Open = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "feedback-pwa-offline-dialog--closed": {
+          "id": "feedback-pwa-offline-dialog--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => <Component open={false} onClose={() => {}} />;",
+          "template": [
+            "const Closed = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
